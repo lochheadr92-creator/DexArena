@@ -24,24 +24,24 @@
     ],
     "moves": [
       {
-        "id": 20010,
-        "name": "Tidal Flood",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
-        "id": 20012,
-        "name": "Tidal Rush",
+        "id": 20010,
+        "name": "Tidal Flood",
         "level": 14
       },
       {
         "id": 20011,
         "name": "Tidal Jab",
-        "level": 20
+        "level": 22
       },
       {
         "id": 20009,
         "name": "Tidal Cannon",
-        "level": 26
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -64,7 +64,7 @@
     "animBack": null,
     "artwork": "/original/o001-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 1,
     "framesFront": [
       "/original/o001-front.png",
@@ -100,24 +100,24 @@
     ],
     "moves": [
       {
-        "id": 20010,
-        "name": "Tidal Flood",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
-        "id": 20012,
-        "name": "Tidal Rush",
+        "id": 20010,
+        "name": "Tidal Flood",
         "level": 14
       },
       {
         "id": 20011,
         "name": "Tidal Jab",
-        "level": 20
+        "level": 22
       },
       {
         "id": 20009,
         "name": "Tidal Cannon",
-        "level": 26
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -140,7 +140,7 @@
     "animBack": null,
     "artwork": "/original/o002-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 2,
     "framesFront": [
       "/original/o002-front.png",
@@ -178,24 +178,24 @@
     ],
     "moves": [
       {
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
+      },
+      {
         "id": 20010,
         "name": "Tidal Flood",
-        "level": 8
-      },
-      {
-        "id": 20067,
-        "name": "Iron Chop",
         "level": 14
-      },
-      {
-        "id": 20009,
-        "name": "Tidal Cannon",
-        "level": 20
       },
       {
         "id": 20065,
         "name": "Iron Cannon",
-        "level": 26
+        "level": 22
+      },
+      {
+        "id": 20009,
+        "name": "Tidal Cannon",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -216,7 +216,7 @@
     "animBack": null,
     "artwork": "/original/o003-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 3,
     "framesFront": [
       "/original/o003-front.png",
@@ -253,9 +253,9 @@
     ],
     "moves": [
       {
-        "id": 20007,
-        "name": "Flame Claw",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20008,
@@ -263,14 +263,14 @@
         "level": 14
       },
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 20
+        "id": 20005,
+        "name": "Flame Bolt",
+        "level": 22
       },
       {
-        "id": 20052,
-        "name": "Boulder Slam",
-        "level": 26
+        "id": 20007,
+        "name": "Flame Claw",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -293,7 +293,7 @@
     "animBack": null,
     "artwork": "/original/o004-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 56,
     "framesFront": [
       "/original/o004-front.png",
@@ -330,9 +330,9 @@
     ],
     "moves": [
       {
-        "id": 20007,
-        "name": "Flame Claw",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20008,
@@ -340,14 +340,14 @@
         "level": 14
       },
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 20
+        "id": 20005,
+        "name": "Flame Bolt",
+        "level": 22
       },
       {
-        "id": 20052,
-        "name": "Boulder Slam",
-        "level": 26
+        "id": 20007,
+        "name": "Flame Claw",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -370,7 +370,7 @@
     "animBack": null,
     "artwork": "/original/o005-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 57,
     "framesFront": [
       "/original/o005-front.png",
@@ -407,9 +407,9 @@
     ],
     "moves": [
       {
-        "id": 20007,
-        "name": "Flame Claw",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20008,
@@ -419,12 +419,12 @@
       {
         "id": 20027,
         "name": "Combat Strike",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 26
+        "id": 20007,
+        "name": "Flame Claw",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -445,7 +445,7 @@
     "animBack": null,
     "artwork": "/original/o006-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 58,
     "framesFront": [
       "/original/o006-front.png",
@@ -481,9 +481,9 @@
     ],
     "moves": [
       {
-        "id": 20011,
-        "name": "Tidal Jab",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20012,
@@ -491,14 +491,14 @@
         "level": 14
       },
       {
-        "id": 20023,
-        "name": "Frost Shard",
-        "level": 20
+        "id": 20009,
+        "name": "Tidal Cannon",
+        "level": 22
       },
       {
-        "id": 20036,
-        "name": "Terra Slam",
-        "level": 26
+        "id": 20011,
+        "name": "Tidal Jab",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -521,7 +521,7 @@
     "animBack": null,
     "artwork": "/original/o007-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 122,
     "framesFront": [
       "/original/o007-front.png",
@@ -558,24 +558,24 @@
     ],
     "moves": [
       {
-        "id": 20011,
-        "name": "Tidal Jab",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
-        "id": 20012,
-        "name": "Tidal Rush",
+        "id": 20010,
+        "name": "Tidal Flood",
         "level": 14
       },
       {
-        "id": 20023,
-        "name": "Frost Shard",
-        "level": 20
+        "id": 20011,
+        "name": "Tidal Jab",
+        "level": 22
       },
       {
-        "id": 20036,
-        "name": "Terra Slam",
-        "level": 26
+        "id": 20009,
+        "name": "Tidal Cannon",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -598,7 +598,7 @@
     "animBack": null,
     "artwork": "/original/o008-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 123,
     "framesFront": [
       "/original/o008-front.png",
@@ -636,24 +636,24 @@
     ],
     "moves": [
       {
-        "id": 20011,
-        "name": "Tidal Jab",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
-        "id": 20012,
-        "name": "Tidal Rush",
+        "id": 20010,
+        "name": "Tidal Flood",
         "level": 14
       },
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 20
+        "id": 20033,
+        "name": "Terra Cannon",
+        "level": 22
       },
       {
-        "id": 20023,
-        "name": "Frost Shard",
-        "level": 26
+        "id": 20009,
+        "name": "Tidal Cannon",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -674,7 +674,7 @@
     "animBack": null,
     "artwork": "/original/o009-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 124,
     "framesFront": [
       "/original/o009-front.png",
@@ -711,9 +711,9 @@
     ],
     "moves": [
       {
-        "id": 20011,
-        "name": "Tidal Jab",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20012,
@@ -721,14 +721,14 @@
         "level": 14
       },
       {
-        "id": 20023,
-        "name": "Frost Shard",
-        "level": 20
+        "id": 20009,
+        "name": "Tidal Cannon",
+        "level": 22
       },
       {
-        "id": 20071,
-        "name": "Stonewall",
-        "level": 26
+        "id": 20011,
+        "name": "Tidal Jab",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -751,7 +751,7 @@
     "animBack": null,
     "artwork": "/original/o010-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 137,
     "framesFront": [
       "/original/o010-front.png",
@@ -789,9 +789,9 @@
     ],
     "moves": [
       {
-        "id": 20011,
-        "name": "Tidal Jab",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20012,
@@ -801,12 +801,12 @@
       {
         "id": 20051,
         "name": "Boulder Crush",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20071,
-        "name": "Stonewall",
-        "level": 26
+        "id": 20011,
+        "name": "Tidal Jab",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -829,7 +829,7 @@
     "animBack": null,
     "artwork": "/original/o011-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 138,
     "framesFront": [
       "/original/o011-front.png",
@@ -867,9 +867,9 @@
     ],
     "moves": [
       {
-        "id": 20011,
-        "name": "Tidal Jab",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20012,
@@ -879,12 +879,12 @@
       {
         "id": 20051,
         "name": "Boulder Crush",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20069,
-        "name": "Aegis Ward",
-        "level": 26
+        "id": 20011,
+        "name": "Tidal Jab",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -905,7 +905,7 @@
     "animBack": null,
     "artwork": "/original/o012-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 139,
     "framesFront": [
       "/original/o012-front.png",
@@ -941,24 +941,24 @@
     ],
     "moves": [
       {
-        "id": 20015,
-        "name": "Volt Jab",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
-        "id": 20016,
-        "name": "Volt Dash",
+        "id": 20014,
+        "name": "Volt Storm",
         "level": 14
       },
       {
-        "id": 20067,
-        "name": "Iron Chop",
-        "level": 20
+        "id": 20015,
+        "name": "Volt Jab",
+        "level": 22
       },
       {
-        "id": 20072,
-        "name": "Adrenal Surge",
-        "level": 26
+        "id": 20013,
+        "name": "Volt Bolt",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -981,7 +981,7 @@
     "animBack": null,
     "artwork": "/original/o013-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 101,
     "framesFront": [
       "/original/o013-front.png",
@@ -1017,9 +1017,9 @@
     ],
     "moves": [
       {
-        "id": 20015,
-        "name": "Volt Jab",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20016,
@@ -1027,14 +1027,14 @@
         "level": 14
       },
       {
-        "id": 20067,
-        "name": "Iron Chop",
-        "level": 20
+        "id": 20013,
+        "name": "Volt Bolt",
+        "level": 22
       },
       {
-        "id": 20072,
-        "name": "Adrenal Surge",
-        "level": 26
+        "id": 20015,
+        "name": "Volt Jab",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -1057,7 +1057,7 @@
     "animBack": null,
     "artwork": "/original/o014-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 102,
     "framesFront": [
       "/original/o014-front.png",
@@ -1094,24 +1094,24 @@
     ],
     "moves": [
       {
-        "id": 20015,
-        "name": "Volt Jab",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
-        "id": 20016,
-        "name": "Volt Dash",
+        "id": 20014,
+        "name": "Volt Storm",
         "level": 14
       },
       {
-        "id": 20067,
-        "name": "Iron Chop",
-        "level": 20
+        "id": 20015,
+        "name": "Volt Jab",
+        "level": 22
       },
       {
-        "id": 20072,
-        "name": "Adrenal Surge",
-        "level": 26
+        "id": 20013,
+        "name": "Volt Bolt",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -1132,7 +1132,7 @@
     "animBack": null,
     "artwork": "/original/o015-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 103,
     "framesFront": [
       "/original/o015-front.png",
@@ -1169,9 +1169,9 @@
     ],
     "moves": [
       {
-        "id": 20051,
-        "name": "Boulder Crush",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20052,
@@ -1181,12 +1181,12 @@
       {
         "id": 20047,
         "name": "Swarm Pincer",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20071,
-        "name": "Stonewall",
-        "level": 26
+        "id": 20051,
+        "name": "Boulder Crush",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -1209,7 +1209,7 @@
     "animBack": null,
     "artwork": "/original/o016-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 66,
     "framesFront": [
       "/original/o016-front.png",
@@ -1247,9 +1247,9 @@
     ],
     "moves": [
       {
-        "id": 20051,
-        "name": "Boulder Crush",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20052,
@@ -1259,12 +1259,12 @@
       {
         "id": 20047,
         "name": "Swarm Pincer",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20071,
-        "name": "Stonewall",
-        "level": 26
+        "id": 20051,
+        "name": "Boulder Crush",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -1287,7 +1287,7 @@
     "animBack": null,
     "artwork": "/original/o017-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 67,
     "framesFront": [
       "/original/o017-front.png",
@@ -1325,9 +1325,9 @@
     ],
     "moves": [
       {
-        "id": 20051,
-        "name": "Boulder Crush",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20052,
@@ -1337,12 +1337,12 @@
       {
         "id": 20035,
         "name": "Terra Swipe",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20069,
-        "name": "Aegis Ward",
-        "level": 26
+        "id": 20051,
+        "name": "Boulder Crush",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -1363,7 +1363,7 @@
     "animBack": null,
     "artwork": "/original/o018-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 68,
     "framesFront": [
       "/original/o018-front.png",
@@ -1399,9 +1399,9 @@
     ],
     "moves": [
       {
-        "id": 20045,
-        "name": "Swarm Shot",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20046,
@@ -1409,14 +1409,14 @@
         "level": 14
       },
       {
-        "id": 20017,
-        "name": "Thorn Ray",
-        "level": 20
+        "id": 20047,
+        "name": "Swarm Pincer",
+        "level": 22
       },
       {
-        "id": 20062,
-        "name": "Shadow Void",
-        "level": 26
+        "id": 20045,
+        "name": "Swarm Shot",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -1439,7 +1439,7 @@
     "animBack": null,
     "artwork": "/original/o019-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 10,
     "framesFront": [
       "/original/o019-front.png",
@@ -1476,9 +1476,9 @@
     ],
     "moves": [
       {
-        "id": 20045,
-        "name": "Swarm Shot",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20046,
@@ -1488,12 +1488,12 @@
       {
         "id": 20037,
         "name": "Gale Shot",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20017,
-        "name": "Thorn Ray",
-        "level": 26
+        "id": 20045,
+        "name": "Swarm Shot",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -1516,7 +1516,7 @@
     "animBack": null,
     "artwork": "/original/o020-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 11,
     "framesFront": [
       "/original/o020-front.png",
@@ -1554,9 +1554,9 @@
     ],
     "moves": [
       {
-        "id": 20045,
-        "name": "Swarm Shot",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20046,
@@ -1566,12 +1566,12 @@
       {
         "id": 20037,
         "name": "Gale Shot",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20017,
-        "name": "Thorn Ray",
-        "level": 26
+        "id": 20045,
+        "name": "Swarm Shot",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -1592,7 +1592,7 @@
     "animBack": null,
     "artwork": "/original/o021-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 12,
     "framesFront": [
       "/original/o021-front.png",
@@ -1629,9 +1629,9 @@
     ],
     "moves": [
       {
-        "id": 20041,
-        "name": "Mind Beam",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20042,
@@ -1639,14 +1639,14 @@
         "level": 14
       },
       {
-        "id": 20025,
-        "name": "Combat Shot",
-        "level": 20
+        "id": 20043,
+        "name": "Mind Smash",
+        "level": 22
       },
       {
-        "id": 20054,
-        "name": "Phantom Veil",
-        "level": 26
+        "id": 20041,
+        "name": "Mind Beam",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -1669,7 +1669,7 @@
     "animBack": null,
     "artwork": "/original/o022-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 127,
     "framesFront": [
       "/original/o022-front.png",
@@ -1706,9 +1706,9 @@
     ],
     "moves": [
       {
-        "id": 20041,
-        "name": "Mind Beam",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20042,
@@ -1716,14 +1716,14 @@
         "level": 14
       },
       {
-        "id": 20025,
-        "name": "Combat Shot",
-        "level": 20
+        "id": 20043,
+        "name": "Mind Smash",
+        "level": 22
       },
       {
-        "id": 20054,
-        "name": "Phantom Veil",
-        "level": 26
+        "id": 20041,
+        "name": "Mind Beam",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -1746,7 +1746,7 @@
     "animBack": null,
     "artwork": "/original/o023-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 128,
     "framesFront": [
       "/original/o023-front.png",
@@ -1783,9 +1783,9 @@
     ],
     "moves": [
       {
-        "id": 20041,
-        "name": "Mind Beam",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20042,
@@ -1795,12 +1795,12 @@
       {
         "id": 20053,
         "name": "Phantom Ray",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20025,
-        "name": "Combat Shot",
-        "level": 26
+        "id": 20041,
+        "name": "Mind Beam",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -1821,7 +1821,7 @@
     "animBack": null,
     "artwork": "/original/o024-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 129,
     "framesFront": [
       "/original/o024-front.png",
@@ -1857,9 +1857,9 @@
     ],
     "moves": [
       {
-        "id": 20059,
-        "name": "Draco Rend",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20060,
@@ -1867,14 +1867,14 @@
         "level": 14
       },
       {
-        "id": 20007,
-        "name": "Flame Claw",
-        "level": 20
+        "id": 20057,
+        "name": "Draco Pulse",
+        "level": 22
       },
       {
-        "id": 20040,
-        "name": "Gale Rush",
-        "level": 26
+        "id": 20059,
+        "name": "Draco Rend",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -1897,7 +1897,7 @@
     "animBack": null,
     "artwork": "/original/o025-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 97,
     "framesFront": [
       "/original/o025-front.png",
@@ -1934,9 +1934,9 @@
     ],
     "moves": [
       {
-        "id": 20059,
-        "name": "Draco Rend",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20060,
@@ -1944,14 +1944,14 @@
         "level": 14
       },
       {
-        "id": 20007,
-        "name": "Flame Claw",
-        "level": 20
+        "id": 20057,
+        "name": "Draco Pulse",
+        "level": 22
       },
       {
-        "id": 20040,
-        "name": "Gale Rush",
-        "level": 26
+        "id": 20059,
+        "name": "Draco Rend",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -1974,7 +1974,7 @@
     "animBack": null,
     "artwork": "/original/o026-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 98,
     "framesFront": [
       "/original/o026-front.png",
@@ -2011,9 +2011,9 @@
     ],
     "moves": [
       {
-        "id": 20059,
-        "name": "Draco Rend",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20060,
@@ -2021,14 +2021,14 @@
         "level": 14
       },
       {
-        "id": 20007,
-        "name": "Flame Claw",
-        "level": 20
+        "id": 20057,
+        "name": "Draco Pulse",
+        "level": 22
       },
       {
-        "id": 20040,
-        "name": "Gale Rush",
-        "level": 26
+        "id": 20059,
+        "name": "Draco Rend",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -2049,7 +2049,7 @@
     "animBack": null,
     "artwork": "/original/o027-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 99,
     "framesFront": [
       "/original/o027-front.png",
@@ -2086,9 +2086,9 @@
     ],
     "moves": [
       {
-        "id": 20053,
-        "name": "Phantom Ray",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20054,
@@ -2096,14 +2096,14 @@
         "level": 14
       },
       {
-        "id": 20041,
-        "name": "Mind Beam",
-        "level": 20
+        "id": 20055,
+        "name": "Phantom Claw",
+        "level": 22
       },
       {
-        "id": 20062,
-        "name": "Shadow Void",
-        "level": 26
+        "id": 20053,
+        "name": "Phantom Ray",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -2126,7 +2126,7 @@
     "animBack": null,
     "artwork": "/original/o028-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 72,
     "framesFront": [
       "/original/o028-front.png",
@@ -2163,9 +2163,9 @@
     ],
     "moves": [
       {
-        "id": 20053,
-        "name": "Phantom Ray",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20054,
@@ -2175,12 +2175,12 @@
       {
         "id": 20005,
         "name": "Flame Bolt",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20041,
-        "name": "Mind Beam",
-        "level": 26
+        "id": 20053,
+        "name": "Phantom Ray",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -2203,7 +2203,7 @@
     "animBack": null,
     "artwork": "/original/o029-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 73,
     "framesFront": [
       "/original/o029-front.png",
@@ -2241,9 +2241,9 @@
     ],
     "moves": [
       {
-        "id": 20053,
-        "name": "Phantom Ray",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20054,
@@ -2253,12 +2253,12 @@
       {
         "id": 20005,
         "name": "Flame Bolt",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20041,
-        "name": "Mind Beam",
-        "level": 26
+        "id": 20053,
+        "name": "Phantom Ray",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -2279,7 +2279,7 @@
     "animBack": null,
     "artwork": "/original/o030-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 74,
     "framesFront": [
       "/original/o030-front.png",
@@ -2315,9 +2315,9 @@
     ],
     "moves": [
       {
-        "id": 20027,
-        "name": "Combat Strike",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20028,
@@ -2325,14 +2325,14 @@
         "level": 14
       },
       {
-        "id": 20051,
-        "name": "Boulder Crush",
-        "level": 20
+        "id": 20025,
+        "name": "Combat Shot",
+        "level": 22
       },
       {
-        "id": 20064,
-        "name": "Shadow Charge",
-        "level": 26
+        "id": 20027,
+        "name": "Combat Strike",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -2355,7 +2355,7 @@
     "animBack": null,
     "artwork": "/original/o031-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 59,
     "framesFront": [
       "/original/o031-front.png",
@@ -2391,9 +2391,9 @@
     ],
     "moves": [
       {
-        "id": 20027,
-        "name": "Combat Strike",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20028,
@@ -2401,14 +2401,14 @@
         "level": 14
       },
       {
-        "id": 20051,
-        "name": "Boulder Crush",
-        "level": 20
+        "id": 20025,
+        "name": "Combat Shot",
+        "level": 22
       },
       {
-        "id": 20064,
-        "name": "Shadow Charge",
-        "level": 26
+        "id": 20027,
+        "name": "Combat Strike",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -2431,7 +2431,7 @@
     "animBack": null,
     "artwork": "/original/o032-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 60,
     "framesFront": [
       "/original/o032-front.png",
@@ -2469,9 +2469,9 @@
     ],
     "moves": [
       {
-        "id": 20027,
-        "name": "Combat Strike",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20028,
@@ -2481,12 +2481,12 @@
       {
         "id": 20067,
         "name": "Iron Chop",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20051,
-        "name": "Boulder Crush",
-        "level": 26
+        "id": 20027,
+        "name": "Combat Strike",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -2507,7 +2507,7 @@
     "animBack": null,
     "artwork": "/original/o033-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 61,
     "framesFront": [
       "/original/o033-front.png",
@@ -2544,9 +2544,9 @@
     ],
     "moves": [
       {
-        "id": 20023,
-        "name": "Frost Shard",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20024,
@@ -2554,14 +2554,14 @@
         "level": 14
       },
       {
-        "id": 20039,
-        "name": "Gale Peck",
-        "level": 20
+        "id": 20021,
+        "name": "Frost Beam",
+        "level": 22
       },
       {
-        "id": 20069,
-        "name": "Aegis Ward",
-        "level": 26
+        "id": 20023,
+        "name": "Frost Shard",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -2584,7 +2584,7 @@
     "animBack": null,
     "artwork": "/original/o034-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 107,
     "framesFront": [
       "/original/o034-front.png",
@@ -2620,9 +2620,9 @@
     ],
     "moves": [
       {
-        "id": 20023,
-        "name": "Frost Shard",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20024,
@@ -2630,14 +2630,14 @@
         "level": 14
       },
       {
-        "id": 20039,
-        "name": "Gale Peck",
-        "level": 20
+        "id": 20021,
+        "name": "Frost Beam",
+        "level": 22
       },
       {
-        "id": 20071,
-        "name": "Stonewall",
-        "level": 26
+        "id": 20023,
+        "name": "Frost Shard",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -2660,7 +2660,7 @@
     "animBack": null,
     "artwork": "/original/o035-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 108,
     "framesFront": [
       "/original/o035-front.png",
@@ -2698,9 +2698,9 @@
     ],
     "moves": [
       {
-        "id": 20023,
-        "name": "Frost Shard",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20024,
@@ -2710,12 +2710,12 @@
       {
         "id": 20011,
         "name": "Tidal Jab",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20071,
-        "name": "Stonewall",
-        "level": 26
+        "id": 20023,
+        "name": "Frost Shard",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -2736,7 +2736,7 @@
     "animBack": null,
     "artwork": "/original/o036-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 109,
     "framesFront": [
       "/original/o036-front.png",
@@ -2773,9 +2773,9 @@
     ],
     "moves": [
       {
-        "id": 20063,
-        "name": "Shadow Bite",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20064,
@@ -2783,14 +2783,14 @@
         "level": 14
       },
       {
-        "id": 20055,
-        "name": "Phantom Claw",
-        "level": 20
+        "id": 20061,
+        "name": "Shadow Pulse",
+        "level": 22
       },
       {
-        "id": 20072,
-        "name": "Adrenal Surge",
-        "level": 26
+        "id": 20063,
+        "name": "Shadow Bite",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -2813,7 +2813,7 @@
     "animBack": null,
     "artwork": "/original/o037-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 30,
     "framesFront": [
       "/original/o037-front.png",
@@ -2850,9 +2850,9 @@
     ],
     "moves": [
       {
-        "id": 20061,
-        "name": "Shadow Pulse",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20062,
@@ -2860,14 +2860,14 @@
         "level": 14
       },
       {
-        "id": 20053,
-        "name": "Phantom Ray",
-        "level": 20
+        "id": 20063,
+        "name": "Shadow Bite",
+        "level": 22
       },
       {
-        "id": 20070,
-        "name": "Battle Rouse",
-        "level": 26
+        "id": 20061,
+        "name": "Shadow Pulse",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -2890,7 +2890,7 @@
     "animBack": null,
     "artwork": "/original/o038-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 31,
     "framesFront": [
       "/original/o038-front.png",
@@ -2927,9 +2927,9 @@
     ],
     "moves": [
       {
-        "id": 20061,
-        "name": "Shadow Pulse",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20062,
@@ -2939,12 +2939,12 @@
       {
         "id": 20053,
         "name": "Phantom Ray",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20070,
-        "name": "Battle Rouse",
-        "level": 26
+        "id": 20061,
+        "name": "Shadow Pulse",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -2965,7 +2965,7 @@
     "animBack": null,
     "artwork": "/original/o039-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 32,
     "framesFront": [
       "/original/o039-front.png",
@@ -3001,9 +3001,9 @@
     ],
     "moves": [
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20036,
@@ -3011,14 +3011,14 @@
         "level": 14
       },
       {
-        "id": 20051,
-        "name": "Boulder Crush",
-        "level": 20
+        "id": 20033,
+        "name": "Terra Cannon",
+        "level": 22
       },
       {
-        "id": 20071,
-        "name": "Stonewall",
-        "level": 26
+        "id": 20035,
+        "name": "Terra Swipe",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -3041,7 +3041,7 @@
     "animBack": null,
     "artwork": "/original/o040-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 69,
     "framesFront": [
       "/original/o040-front.png",
@@ -3077,9 +3077,9 @@
     ],
     "moves": [
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20036,
@@ -3087,14 +3087,14 @@
         "level": 14
       },
       {
-        "id": 20051,
-        "name": "Boulder Crush",
-        "level": 20
+        "id": 20033,
+        "name": "Terra Cannon",
+        "level": 22
       },
       {
-        "id": 20069,
-        "name": "Aegis Ward",
-        "level": 26
+        "id": 20035,
+        "name": "Terra Swipe",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -3117,7 +3117,7 @@
     "animBack": null,
     "artwork": "/original/o041-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 70,
     "framesFront": [
       "/original/o041-front.png",
@@ -3155,9 +3155,9 @@
     ],
     "moves": [
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20036,
@@ -3167,12 +3167,12 @@
       {
         "id": 20067,
         "name": "Iron Chop",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20071,
-        "name": "Stonewall",
-        "level": 26
+        "id": 20035,
+        "name": "Terra Swipe",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -3193,7 +3193,7 @@
     "animBack": null,
     "artwork": "/original/o042-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 71,
     "framesFront": [
       "/original/o042-front.png",
@@ -3229,9 +3229,9 @@
     ],
     "moves": [
       {
-        "id": 20067,
-        "name": "Iron Chop",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20068,
@@ -3239,14 +3239,14 @@
         "level": 14
       },
       {
-        "id": 20051,
-        "name": "Boulder Crush",
-        "level": 20
+        "id": 20065,
+        "name": "Iron Cannon",
+        "level": 22
       },
       {
-        "id": 20071,
-        "name": "Stonewall",
-        "level": 26
+        "id": 20067,
+        "name": "Iron Chop",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -3269,7 +3269,7 @@
     "animBack": null,
     "artwork": "/original/o043-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 76,
     "framesFront": [
       "/original/o043-front.png",
@@ -3306,9 +3306,9 @@
     ],
     "moves": [
       {
-        "id": 20067,
-        "name": "Iron Chop",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20068,
@@ -3316,14 +3316,14 @@
         "level": 14
       },
       {
-        "id": 20051,
-        "name": "Boulder Crush",
-        "level": 20
+        "id": 20065,
+        "name": "Iron Cannon",
+        "level": 22
       },
       {
-        "id": 20071,
-        "name": "Stonewall",
-        "level": 26
+        "id": 20067,
+        "name": "Iron Chop",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -3346,7 +3346,7 @@
     "animBack": null,
     "artwork": "/original/o044-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 77,
     "framesFront": [
       "/original/o044-front.png",
@@ -3384,9 +3384,9 @@
     ],
     "moves": [
       {
-        "id": 20067,
-        "name": "Iron Chop",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20068,
@@ -3396,12 +3396,12 @@
       {
         "id": 20015,
         "name": "Volt Jab",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20069,
-        "name": "Aegis Ward",
-        "level": 26
+        "id": 20067,
+        "name": "Iron Chop",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -3422,7 +3422,7 @@
     "animBack": null,
     "artwork": "/original/o045-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 78,
     "framesFront": [
       "/original/o045-front.png",
@@ -3459,24 +3459,24 @@
     ],
     "moves": [
       {
-        "id": 20031,
-        "name": "Venom Jab",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
-        "id": 20032,
-        "name": "Venom Slam",
+        "id": 20030,
+        "name": "Venom Cloud",
         "level": 14
       },
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 20
+        "id": 20031,
+        "name": "Venom Jab",
+        "level": 22
       },
       {
-        "id": 20044,
-        "name": "Mind Charge",
-        "level": 26
+        "id": 20029,
+        "name": "Venom Shot",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -3499,7 +3499,7 @@
     "animBack": null,
     "artwork": "/original/o046-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 132,
     "framesFront": [
       "/original/o046-front.png",
@@ -3535,24 +3535,24 @@
     ],
     "moves": [
       {
-        "id": 20031,
-        "name": "Venom Jab",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
-        "id": 20032,
-        "name": "Venom Slam",
+        "id": 20030,
+        "name": "Venom Cloud",
         "level": 14
       },
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 20
+        "id": 20031,
+        "name": "Venom Jab",
+        "level": 22
       },
       {
-        "id": 20044,
-        "name": "Mind Charge",
-        "level": 26
+        "id": 20029,
+        "name": "Venom Shot",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -3575,7 +3575,7 @@
     "animBack": null,
     "artwork": "/original/o047-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 133,
     "framesFront": [
       "/original/o047-front.png",
@@ -3612,24 +3612,24 @@
     ],
     "moves": [
       {
-        "id": 20031,
-        "name": "Venom Jab",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
-        "id": 20032,
-        "name": "Venom Slam",
+        "id": 20030,
+        "name": "Venom Cloud",
         "level": 14
       },
       {
-        "id": 20063,
-        "name": "Shadow Bite",
-        "level": 20
+        "id": 20061,
+        "name": "Shadow Pulse",
+        "level": 22
       },
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 26
+        "id": 20029,
+        "name": "Venom Shot",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -3650,7 +3650,7 @@
     "animBack": null,
     "artwork": "/original/o048-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 134,
     "framesFront": [
       "/original/o048-front.png",
@@ -3686,24 +3686,24 @@
     ],
     "moves": [
       {
-        "id": 20003,
-        "name": "Echo Pound",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
-        "id": 20004,
-        "name": "Echo Tackle",
+        "id": 20002,
+        "name": "Echo Burst",
         "level": 14
       },
       {
-        "id": 20027,
-        "name": "Combat Strike",
-        "level": 20
+        "id": 20003,
+        "name": "Echo Pound",
+        "level": 22
       },
       {
-        "id": 20052,
-        "name": "Boulder Slam",
-        "level": 26
+        "id": 20001,
+        "name": "Echo Shot",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -3726,7 +3726,7 @@
     "animBack": null,
     "artwork": "/original/o049-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 119,
     "framesFront": [
       "/original/o049-front.png",
@@ -3762,9 +3762,9 @@
     ],
     "moves": [
       {
-        "id": 20003,
-        "name": "Echo Pound",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20004,
@@ -3772,14 +3772,14 @@
         "level": 14
       },
       {
-        "id": 20027,
-        "name": "Combat Strike",
-        "level": 20
+        "id": 20001,
+        "name": "Echo Shot",
+        "level": 22
       },
       {
-        "id": 20052,
-        "name": "Boulder Slam",
-        "level": 26
+        "id": 20003,
+        "name": "Echo Pound",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -3802,7 +3802,7 @@
     "animBack": null,
     "artwork": "/original/o050-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 120,
     "framesFront": [
       "/original/o050-front.png",
@@ -3839,24 +3839,24 @@
     ],
     "moves": [
       {
-        "id": 20003,
-        "name": "Echo Pound",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
-        "id": 20004,
-        "name": "Echo Tackle",
+        "id": 20002,
+        "name": "Echo Burst",
         "level": 14
       },
       {
-        "id": 20043,
-        "name": "Mind Smash",
-        "level": 20
+        "id": 20041,
+        "name": "Mind Beam",
+        "level": 22
       },
       {
-        "id": 20027,
-        "name": "Combat Strike",
-        "level": 26
+        "id": 20001,
+        "name": "Echo Shot",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -3877,7 +3877,7 @@
     "animBack": null,
     "artwork": "/original/o051-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 121,
     "framesFront": [
       "/original/o051-front.png",
@@ -3914,9 +3914,9 @@
     ],
     "moves": [
       {
-        "id": 20039,
-        "name": "Gale Peck",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20040,
@@ -3924,14 +3924,14 @@
         "level": 14
       },
       {
-        "id": 20027,
-        "name": "Combat Strike",
-        "level": 20
+        "id": 20037,
+        "name": "Gale Shot",
+        "level": 22
       },
       {
-        "id": 20020,
-        "name": "Thorn Slam",
-        "level": 26
+        "id": 20039,
+        "name": "Gale Peck",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -3954,7 +3954,7 @@
     "animBack": null,
     "artwork": "/original/o052-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 104,
     "framesFront": [
       "/original/o052-front.png",
@@ -3990,9 +3990,9 @@
     ],
     "moves": [
       {
-        "id": 20039,
-        "name": "Gale Peck",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20040,
@@ -4000,14 +4000,14 @@
         "level": 14
       },
       {
-        "id": 20027,
-        "name": "Combat Strike",
-        "level": 20
+        "id": 20037,
+        "name": "Gale Shot",
+        "level": 22
       },
       {
-        "id": 20020,
-        "name": "Thorn Slam",
-        "level": 26
+        "id": 20039,
+        "name": "Gale Peck",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -4030,7 +4030,7 @@
     "animBack": null,
     "artwork": "/original/o053-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 105,
     "framesFront": [
       "/original/o053-front.png",
@@ -4067,9 +4067,9 @@
     ],
     "moves": [
       {
-        "id": 20039,
-        "name": "Gale Peck",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20040,
@@ -4079,12 +4079,12 @@
       {
         "id": 20027,
         "name": "Combat Strike",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20020,
-        "name": "Thorn Slam",
-        "level": 26
+        "id": 20039,
+        "name": "Gale Peck",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -4105,7 +4105,7 @@
     "animBack": null,
     "artwork": "/original/o054-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 106,
     "framesFront": [
       "/original/o054-front.png",
@@ -4141,9 +4141,9 @@
     ],
     "moves": [
       {
-        "id": 20009,
-        "name": "Tidal Cannon",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20010,
@@ -4151,14 +4151,14 @@
         "level": 14
       },
       {
-        "id": 20021,
-        "name": "Frost Beam",
-        "level": 20
+        "id": 20011,
+        "name": "Tidal Jab",
+        "level": 22
       },
       {
-        "id": 20034,
-        "name": "Terra Quake",
-        "level": 26
+        "id": 20009,
+        "name": "Tidal Cannon",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -4181,7 +4181,7 @@
     "animBack": null,
     "artwork": "/original/o055-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 82,
     "framesFront": [
       "/original/o055-front.png",
@@ -4218,9 +4218,9 @@
     ],
     "moves": [
       {
-        "id": 20009,
-        "name": "Tidal Cannon",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20010,
@@ -4230,12 +4230,12 @@
       {
         "id": 20021,
         "name": "Frost Beam",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20034,
-        "name": "Terra Quake",
-        "level": 26
+        "id": 20009,
+        "name": "Tidal Cannon",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -4258,7 +4258,7 @@
     "animBack": null,
     "artwork": "/original/o056-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 83,
     "framesFront": [
       "/original/o056-front.png",
@@ -4295,9 +4295,9 @@
     ],
     "moves": [
       {
-        "id": 20009,
-        "name": "Tidal Cannon",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20010,
@@ -4305,14 +4305,14 @@
         "level": 14
       },
       {
-        "id": 20021,
-        "name": "Frost Beam",
-        "level": 20
+        "id": 20011,
+        "name": "Tidal Jab",
+        "level": 22
       },
       {
-        "id": 20034,
-        "name": "Terra Quake",
-        "level": 26
+        "id": 20009,
+        "name": "Tidal Cannon",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -4333,7 +4333,7 @@
     "animBack": null,
     "artwork": "/original/o057-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 84,
     "framesFront": [
       "/original/o057-front.png",
@@ -4369,9 +4369,9 @@
     ],
     "moves": [
       {
-        "id": 20003,
-        "name": "Echo Pound",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20004,
@@ -4379,14 +4379,14 @@
         "level": 14
       },
       {
-        "id": 20027,
-        "name": "Combat Strike",
-        "level": 20
+        "id": 20001,
+        "name": "Echo Shot",
+        "level": 22
       },
       {
-        "id": 20052,
-        "name": "Boulder Slam",
-        "level": 26
+        "id": 20003,
+        "name": "Echo Pound",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -4409,7 +4409,7 @@
     "animBack": null,
     "artwork": "/original/o058-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 62,
     "framesFront": [
       "/original/o058-front.png",
@@ -4445,24 +4445,24 @@
     ],
     "moves": [
       {
-        "id": 20003,
-        "name": "Echo Pound",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
-        "id": 20004,
-        "name": "Echo Tackle",
+        "id": 20002,
+        "name": "Echo Burst",
         "level": 14
       },
       {
-        "id": 20027,
-        "name": "Combat Strike",
-        "level": 20
+        "id": 20003,
+        "name": "Echo Pound",
+        "level": 22
       },
       {
-        "id": 20052,
-        "name": "Boulder Slam",
-        "level": 26
+        "id": 20001,
+        "name": "Echo Shot",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -4483,7 +4483,7 @@
     "animBack": null,
     "artwork": "/original/o059-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 63,
     "framesFront": [
       "/original/o059-front.png",
@@ -4519,9 +4519,9 @@
     ],
     "moves": [
       {
-        "id": 20003,
-        "name": "Echo Pound",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20004,
@@ -4529,14 +4529,14 @@
         "level": 14
       },
       {
-        "id": 20027,
-        "name": "Combat Strike",
-        "level": 20
+        "id": 20001,
+        "name": "Echo Shot",
+        "level": 22
       },
       {
-        "id": 20072,
-        "name": "Adrenal Surge",
-        "level": 26
+        "id": 20003,
+        "name": "Echo Pound",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -4559,7 +4559,7 @@
     "animBack": null,
     "artwork": "/original/o060-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 85,
     "framesFront": [
       "/original/o060-front.png",
@@ -4597,9 +4597,9 @@
     ],
     "moves": [
       {
-        "id": 20001,
-        "name": "Echo Shot",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20002,
@@ -4609,12 +4609,12 @@
       {
         "id": 20037,
         "name": "Gale Shot",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20070,
-        "name": "Battle Rouse",
-        "level": 26
+        "id": 20001,
+        "name": "Echo Shot",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -4635,7 +4635,7 @@
     "animBack": null,
     "artwork": "/original/o061-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 86,
     "framesFront": [
       "/original/o061-front.png",
@@ -4671,9 +4671,9 @@
     ],
     "moves": [
       {
-        "id": 20003,
-        "name": "Echo Pound",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20004,
@@ -4681,14 +4681,14 @@
         "level": 14
       },
       {
-        "id": 20027,
-        "name": "Combat Strike",
-        "level": 20
+        "id": 20001,
+        "name": "Echo Shot",
+        "level": 22
       },
       {
-        "id": 20052,
-        "name": "Boulder Slam",
-        "level": 26
+        "id": 20003,
+        "name": "Echo Pound",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -4711,7 +4711,7 @@
     "animBack": null,
     "artwork": "/original/o062-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 93,
     "framesFront": [
       "/original/o062-front.png",
@@ -4749,9 +4749,9 @@
     ],
     "moves": [
       {
-        "id": 20003,
-        "name": "Echo Pound",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20004,
@@ -4761,12 +4761,12 @@
       {
         "id": 20035,
         "name": "Terra Swipe",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20027,
-        "name": "Combat Strike",
-        "level": 26
+        "id": 20003,
+        "name": "Echo Pound",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -4787,7 +4787,7 @@
     "animBack": null,
     "artwork": "/original/o063-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 94,
     "framesFront": [
       "/original/o063-front.png",
@@ -4824,9 +4824,9 @@
     ],
     "moves": [
       {
-        "id": 20001,
-        "name": "Echo Shot",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20002,
@@ -4834,14 +4834,14 @@
         "level": 14
       },
       {
-        "id": 20069,
-        "name": "Aegis Ward",
-        "level": 20
+        "id": 20003,
+        "name": "Echo Pound",
+        "level": 22
       },
       {
-        "id": 20070,
-        "name": "Battle Rouse",
-        "level": 26
+        "id": 20001,
+        "name": "Echo Shot",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -4864,7 +4864,7 @@
     "animBack": null,
     "artwork": "/original/o064-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 48,
     "framesFront": [
       "/original/o064-front.png",
@@ -4902,9 +4902,9 @@
     ],
     "moves": [
       {
-        "id": 20001,
-        "name": "Echo Shot",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20002,
@@ -4912,14 +4912,14 @@
         "level": 14
       },
       {
-        "id": 20069,
-        "name": "Aegis Ward",
-        "level": 20
+        "id": 20041,
+        "name": "Mind Beam",
+        "level": 22
       },
       {
-        "id": 20070,
-        "name": "Battle Rouse",
-        "level": 26
+        "id": 20001,
+        "name": "Echo Shot",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -4940,7 +4940,7 @@
     "animBack": null,
     "artwork": "/original/o065-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 49,
     "framesFront": [
       "/original/o065-front.png",
@@ -4977,24 +4977,24 @@
     ],
     "moves": [
       {
-        "id": 20003,
-        "name": "Echo Pound",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
-        "id": 20004,
-        "name": "Echo Tackle",
+        "id": 20002,
+        "name": "Echo Burst",
         "level": 14
       },
       {
-        "id": 20039,
-        "name": "Gale Peck",
-        "level": 20
+        "id": 20037,
+        "name": "Gale Shot",
+        "level": 22
       },
       {
-        "id": 20072,
-        "name": "Adrenal Surge",
-        "level": 26
+        "id": 20001,
+        "name": "Echo Shot",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -5017,7 +5017,7 @@
     "animBack": null,
     "artwork": "/original/o066-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 17,
     "framesFront": [
       "/original/o066-front.png",
@@ -5055,9 +5055,9 @@
     ],
     "moves": [
       {
-        "id": 20003,
-        "name": "Echo Pound",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20004,
@@ -5067,12 +5067,12 @@
       {
         "id": 20039,
         "name": "Gale Peck",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20072,
-        "name": "Adrenal Surge",
-        "level": 26
+        "id": 20003,
+        "name": "Echo Pound",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -5093,7 +5093,7 @@
     "animBack": null,
     "artwork": "/original/o067-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 18,
     "framesFront": [
       "/original/o067-front.png",
@@ -5130,9 +5130,9 @@
     ],
     "moves": [
       {
-        "id": 20003,
-        "name": "Echo Pound",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20004,
@@ -5140,14 +5140,14 @@
         "level": 14
       },
       {
-        "id": 20027,
-        "name": "Combat Strike",
-        "level": 20
+        "id": 20001,
+        "name": "Echo Shot",
+        "level": 22
       },
       {
-        "id": 20052,
-        "name": "Boulder Slam",
-        "level": 26
+        "id": 20003,
+        "name": "Echo Pound",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -5170,7 +5170,7 @@
     "animBack": null,
     "artwork": "/original/o068-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 4,
     "framesFront": [
       "/original/o068-front.png",
@@ -5208,9 +5208,9 @@
     ],
     "moves": [
       {
-        "id": 20003,
-        "name": "Echo Pound",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20004,
@@ -5220,12 +5220,12 @@
       {
         "id": 20027,
         "name": "Combat Strike",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20052,
-        "name": "Boulder Slam",
-        "level": 26
+        "id": 20003,
+        "name": "Echo Pound",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -5246,7 +5246,7 @@
     "animBack": null,
     "artwork": "/original/o069-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 5,
     "framesFront": [
       "/original/o069-front.png",
@@ -5283,9 +5283,9 @@
     ],
     "moves": [
       {
-        "id": 20003,
-        "name": "Echo Pound",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20004,
@@ -5293,14 +5293,14 @@
         "level": 14
       },
       {
-        "id": 20027,
-        "name": "Combat Strike",
-        "level": 20
+        "id": 20001,
+        "name": "Echo Shot",
+        "level": 22
       },
       {
-        "id": 20071,
-        "name": "Stonewall",
-        "level": 26
+        "id": 20003,
+        "name": "Echo Pound",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -5323,7 +5323,7 @@
     "animBack": null,
     "artwork": "/original/o070-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 135,
     "framesFront": [
       "/original/o070-front.png",
@@ -5360,9 +5360,9 @@
     ],
     "moves": [
       {
-        "id": 20003,
-        "name": "Echo Pound",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20004,
@@ -5372,12 +5372,12 @@
       {
         "id": 20019,
         "name": "Thorn Lash",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20069,
-        "name": "Aegis Ward",
-        "level": 26
+        "id": 20003,
+        "name": "Echo Pound",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -5398,7 +5398,7 @@
     "animBack": null,
     "artwork": "/original/o071-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 136,
     "framesFront": [
       "/original/o071-front.png",
@@ -5435,9 +5435,9 @@
     ],
     "moves": [
       {
-        "id": 20011,
-        "name": "Tidal Jab",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20012,
@@ -5445,14 +5445,14 @@
         "level": 14
       },
       {
-        "id": 20023,
-        "name": "Frost Shard",
-        "level": 20
+        "id": 20009,
+        "name": "Tidal Cannon",
+        "level": 22
       },
       {
-        "id": 20036,
-        "name": "Terra Slam",
-        "level": 26
+        "id": 20011,
+        "name": "Tidal Jab",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -5475,7 +5475,7 @@
     "animBack": null,
     "artwork": "/original/o072-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 46,
     "framesFront": [
       "/original/o072-front.png",
@@ -5511,9 +5511,9 @@
     ],
     "moves": [
       {
-        "id": 20011,
-        "name": "Tidal Jab",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20012,
@@ -5521,14 +5521,14 @@
         "level": 14
       },
       {
-        "id": 20023,
-        "name": "Frost Shard",
-        "level": 20
+        "id": 20009,
+        "name": "Tidal Cannon",
+        "level": 22
       },
       {
-        "id": 20036,
-        "name": "Terra Slam",
-        "level": 26
+        "id": 20011,
+        "name": "Tidal Jab",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -5549,7 +5549,7 @@
     "animBack": null,
     "artwork": "/original/o073-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 47,
     "framesFront": [
       "/original/o073-front.png",
@@ -5586,9 +5586,9 @@
     ],
     "moves": [
       {
-        "id": 20009,
-        "name": "Tidal Cannon",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20010,
@@ -5596,14 +5596,14 @@
         "level": 14
       },
       {
-        "id": 20069,
-        "name": "Aegis Ward",
-        "level": 20
+        "id": 20011,
+        "name": "Tidal Jab",
+        "level": 22
       },
       {
-        "id": 20070,
-        "name": "Battle Rouse",
-        "level": 26
+        "id": 20009,
+        "name": "Tidal Cannon",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -5626,7 +5626,7 @@
     "animBack": null,
     "artwork": "/original/o074-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 87,
     "framesFront": [
       "/original/o074-front.png",
@@ -5663,9 +5663,9 @@
     ],
     "moves": [
       {
-        "id": 20009,
-        "name": "Tidal Cannon",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20010,
@@ -5673,14 +5673,14 @@
         "level": 14
       },
       {
-        "id": 20069,
-        "name": "Aegis Ward",
-        "level": 20
+        "id": 20029,
+        "name": "Venom Shot",
+        "level": 22
       },
       {
-        "id": 20070,
-        "name": "Battle Rouse",
-        "level": 26
+        "id": 20009,
+        "name": "Tidal Cannon",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -5701,7 +5701,7 @@
     "animBack": null,
     "artwork": "/original/o075-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 88,
     "framesFront": [
       "/original/o075-front.png",
@@ -5738,9 +5738,9 @@
     ],
     "moves": [
       {
-        "id": 20011,
-        "name": "Tidal Jab",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20012,
@@ -5748,14 +5748,14 @@
         "level": 14
       },
       {
-        "id": 20023,
-        "name": "Frost Shard",
-        "level": 20
+        "id": 20009,
+        "name": "Tidal Cannon",
+        "level": 22
       },
       {
-        "id": 20072,
-        "name": "Adrenal Surge",
-        "level": 26
+        "id": 20011,
+        "name": "Tidal Jab",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -5778,7 +5778,7 @@
     "animBack": null,
     "artwork": "/original/o076-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 15,
     "framesFront": [
       "/original/o076-front.png",
@@ -5815,9 +5815,9 @@
     ],
     "moves": [
       {
-        "id": 20009,
-        "name": "Tidal Cannon",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20010,
@@ -5827,12 +5827,12 @@
       {
         "id": 20037,
         "name": "Gale Shot",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20070,
-        "name": "Battle Rouse",
-        "level": 26
+        "id": 20009,
+        "name": "Tidal Cannon",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -5853,7 +5853,7 @@
     "animBack": null,
     "artwork": "/original/o077-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 16,
     "framesFront": [
       "/original/o077-front.png",
@@ -5889,9 +5889,9 @@
     ],
     "moves": [
       {
-        "id": 20011,
-        "name": "Tidal Jab",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20012,
@@ -5899,14 +5899,14 @@
         "level": 14
       },
       {
-        "id": 20023,
-        "name": "Frost Shard",
-        "level": 20
+        "id": 20009,
+        "name": "Tidal Cannon",
+        "level": 22
       },
       {
-        "id": 20071,
-        "name": "Stonewall",
-        "level": 26
+        "id": 20011,
+        "name": "Tidal Jab",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -5929,7 +5929,7 @@
     "animBack": null,
     "artwork": "/original/o078-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 112,
     "framesFront": [
       "/original/o078-front.png",
@@ -5967,9 +5967,9 @@
     ],
     "moves": [
       {
-        "id": 20011,
-        "name": "Tidal Jab",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20012,
@@ -5979,12 +5979,12 @@
       {
         "id": 20035,
         "name": "Terra Swipe",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20071,
-        "name": "Stonewall",
-        "level": 26
+        "id": 20011,
+        "name": "Tidal Jab",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -6005,7 +6005,7 @@
     "animBack": null,
     "artwork": "/original/o079-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 113,
     "framesFront": [
       "/original/o079-front.png",
@@ -6041,9 +6041,9 @@
     ],
     "moves": [
       {
-        "id": 20011,
-        "name": "Tidal Jab",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20012,
@@ -6051,14 +6051,14 @@
         "level": 14
       },
       {
-        "id": 20023,
-        "name": "Frost Shard",
-        "level": 20
+        "id": 20009,
+        "name": "Tidal Cannon",
+        "level": 22
       },
       {
-        "id": 20036,
-        "name": "Terra Slam",
-        "level": 26
+        "id": 20011,
+        "name": "Tidal Jab",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -6081,7 +6081,7 @@
     "animBack": null,
     "artwork": "/original/o080-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 50,
     "framesFront": [
       "/original/o080-front.png",
@@ -6119,9 +6119,9 @@
     ],
     "moves": [
       {
-        "id": 20011,
-        "name": "Tidal Jab",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20012,
@@ -6131,12 +6131,12 @@
       {
         "id": 20047,
         "name": "Swarm Pincer",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20023,
-        "name": "Frost Shard",
-        "level": 26
+        "id": 20011,
+        "name": "Tidal Jab",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -6157,7 +6157,7 @@
     "animBack": null,
     "artwork": "/original/o081-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 51,
     "framesFront": [
       "/original/o081-front.png",
@@ -6193,9 +6193,9 @@
     ],
     "moves": [
       {
-        "id": 20019,
-        "name": "Thorn Lash",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20020,
@@ -6203,14 +6203,14 @@
         "level": 14
       },
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 20
+        "id": 20017,
+        "name": "Thorn Ray",
+        "level": 22
       },
       {
-        "id": 20052,
-        "name": "Boulder Slam",
-        "level": 26
+        "id": 20019,
+        "name": "Thorn Lash",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -6233,7 +6233,7 @@
     "animBack": null,
     "artwork": "/original/o082-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 26,
     "framesFront": [
       "/original/o082-front.png",
@@ -6271,9 +6271,9 @@
     ],
     "moves": [
       {
-        "id": 20019,
-        "name": "Thorn Lash",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20020,
@@ -6283,12 +6283,12 @@
       {
         "id": 20027,
         "name": "Combat Strike",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 26
+        "id": 20019,
+        "name": "Thorn Lash",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -6309,7 +6309,7 @@
     "animBack": null,
     "artwork": "/original/o083-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 27,
     "framesFront": [
       "/original/o083-front.png",
@@ -6346,9 +6346,9 @@
     ],
     "moves": [
       {
-        "id": 20019,
-        "name": "Thorn Lash",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20020,
@@ -6356,14 +6356,14 @@
         "level": 14
       },
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 20
+        "id": 20017,
+        "name": "Thorn Ray",
+        "level": 22
       },
       {
-        "id": 20052,
-        "name": "Boulder Slam",
-        "level": 26
+        "id": 20019,
+        "name": "Thorn Lash",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -6386,7 +6386,7 @@
     "animBack": null,
     "artwork": "/original/o084-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 130,
     "framesFront": [
       "/original/o084-front.png",
@@ -6423,9 +6423,9 @@
     ],
     "moves": [
       {
-        "id": 20019,
-        "name": "Thorn Lash",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20020,
@@ -6435,12 +6435,12 @@
       {
         "id": 20031,
         "name": "Venom Jab",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 26
+        "id": 20019,
+        "name": "Thorn Lash",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -6461,7 +6461,7 @@
     "animBack": null,
     "artwork": "/original/o085-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 131,
     "framesFront": [
       "/original/o085-front.png",
@@ -6498,24 +6498,24 @@
     ],
     "moves": [
       {
-        "id": 20017,
-        "name": "Thorn Ray",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
-        "id": 20018,
-        "name": "Thorn Bloom",
+        "id": 20020,
+        "name": "Thorn Slam",
         "level": 14
       },
       {
-        "id": 20033,
-        "name": "Terra Cannon",
-        "level": 20
+        "id": 20017,
+        "name": "Thorn Ray",
+        "level": 22
       },
       {
-        "id": 20070,
-        "name": "Battle Rouse",
-        "level": 26
+        "id": 20019,
+        "name": "Thorn Lash",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -6538,7 +6538,7 @@
     "animBack": null,
     "artwork": "/original/o086-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 110,
     "framesFront": [
       "/original/o086-front.png",
@@ -6575,24 +6575,24 @@
     ],
     "moves": [
       {
-        "id": 20017,
-        "name": "Thorn Ray",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
-        "id": 20018,
-        "name": "Thorn Bloom",
+        "id": 20020,
+        "name": "Thorn Slam",
         "level": 14
       },
       {
-        "id": 20037,
-        "name": "Gale Shot",
-        "level": 20
+        "id": 20039,
+        "name": "Gale Peck",
+        "level": 22
       },
       {
-        "id": 20070,
-        "name": "Battle Rouse",
-        "level": 26
+        "id": 20019,
+        "name": "Thorn Lash",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -6613,7 +6613,7 @@
     "animBack": null,
     "artwork": "/original/o087-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 111,
     "framesFront": [
       "/original/o087-front.png",
@@ -6650,9 +6650,9 @@
     ],
     "moves": [
       {
-        "id": 20019,
-        "name": "Thorn Lash",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20020,
@@ -6660,14 +6660,14 @@
         "level": 14
       },
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 20
+        "id": 20017,
+        "name": "Thorn Ray",
+        "level": 22
       },
       {
-        "id": 20069,
-        "name": "Aegis Ward",
-        "level": 26
+        "id": 20019,
+        "name": "Thorn Lash",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -6690,7 +6690,7 @@
     "animBack": null,
     "artwork": "/original/o088-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 52,
     "framesFront": [
       "/original/o088-front.png",
@@ -6727,9 +6727,9 @@
     ],
     "moves": [
       {
-        "id": 20019,
-        "name": "Thorn Lash",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20020,
@@ -6739,12 +6739,12 @@
       {
         "id": 20035,
         "name": "Terra Swipe",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20069,
-        "name": "Aegis Ward",
-        "level": 26
+        "id": 20019,
+        "name": "Thorn Lash",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -6765,7 +6765,7 @@
     "animBack": null,
     "artwork": "/original/o089-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 53,
     "framesFront": [
       "/original/o089-front.png",
@@ -6802,9 +6802,9 @@
     ],
     "moves": [
       {
-        "id": 20017,
-        "name": "Thorn Ray",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20018,
@@ -6812,14 +6812,14 @@
         "level": 14
       },
       {
-        "id": 20069,
-        "name": "Aegis Ward",
-        "level": 20
+        "id": 20019,
+        "name": "Thorn Lash",
+        "level": 22
       },
       {
-        "id": 20070,
-        "name": "Battle Rouse",
-        "level": 26
+        "id": 20017,
+        "name": "Thorn Ray",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -6842,7 +6842,7 @@
     "animBack": null,
     "artwork": "/original/o090-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 6,
     "framesFront": [
       "/original/o090-front.png",
@@ -6879,9 +6879,9 @@
     ],
     "moves": [
       {
-        "id": 20017,
-        "name": "Thorn Ray",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20018,
@@ -6889,14 +6889,14 @@
         "level": 14
       },
       {
-        "id": 20069,
-        "name": "Aegis Ward",
-        "level": 20
+        "id": 20019,
+        "name": "Thorn Lash",
+        "level": 22
       },
       {
-        "id": 20070,
-        "name": "Battle Rouse",
-        "level": 26
+        "id": 20017,
+        "name": "Thorn Ray",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -6917,7 +6917,7 @@
     "animBack": null,
     "artwork": "/original/o091-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 7,
     "framesFront": [
       "/original/o091-front.png",
@@ -6953,9 +6953,9 @@
     ],
     "moves": [
       {
-        "id": 20047,
-        "name": "Swarm Pincer",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20048,
@@ -6963,14 +6963,14 @@
         "level": 14
       },
       {
-        "id": 20019,
-        "name": "Thorn Lash",
-        "level": 20
+        "id": 20045,
+        "name": "Swarm Shot",
+        "level": 22
       },
       {
-        "id": 20072,
-        "name": "Adrenal Surge",
-        "level": 26
+        "id": 20047,
+        "name": "Swarm Pincer",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -6993,7 +6993,7 @@
     "animBack": null,
     "artwork": "/original/o092-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 42,
     "framesFront": [
       "/original/o092-front.png",
@@ -7031,24 +7031,24 @@
     ],
     "moves": [
       {
-        "id": 20047,
-        "name": "Swarm Pincer",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
-        "id": 20048,
-        "name": "Swarm Tackle",
+        "id": 20046,
+        "name": "Swarm Hive",
         "level": 14
       },
       {
-        "id": 20039,
-        "name": "Gale Peck",
-        "level": 20
+        "id": 20037,
+        "name": "Gale Shot",
+        "level": 22
       },
       {
-        "id": 20072,
-        "name": "Adrenal Surge",
-        "level": 26
+        "id": 20045,
+        "name": "Swarm Shot",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -7069,7 +7069,7 @@
     "animBack": null,
     "artwork": "/original/o093-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 43,
     "framesFront": [
       "/original/o093-front.png",
@@ -7106,24 +7106,24 @@
     ],
     "moves": [
       {
-        "id": 20047,
-        "name": "Swarm Pincer",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
-        "id": 20048,
-        "name": "Swarm Tackle",
+        "id": 20046,
+        "name": "Swarm Hive",
         "level": 14
       },
       {
-        "id": 20019,
-        "name": "Thorn Lash",
-        "level": 20
+        "id": 20047,
+        "name": "Swarm Pincer",
+        "level": 22
       },
       {
-        "id": 20064,
-        "name": "Shadow Charge",
-        "level": 26
+        "id": 20045,
+        "name": "Swarm Shot",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -7146,7 +7146,7 @@
     "animBack": null,
     "artwork": "/original/o094-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 91,
     "framesFront": [
       "/original/o094-front.png",
@@ -7184,24 +7184,24 @@
     ],
     "moves": [
       {
-        "id": 20047,
-        "name": "Swarm Pincer",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
-        "id": 20048,
-        "name": "Swarm Tackle",
+        "id": 20046,
+        "name": "Swarm Hive",
         "level": 14
       },
       {
-        "id": 20031,
-        "name": "Venom Jab",
-        "level": 20
+        "id": 20029,
+        "name": "Venom Shot",
+        "level": 22
       },
       {
-        "id": 20019,
-        "name": "Thorn Lash",
-        "level": 26
+        "id": 20045,
+        "name": "Swarm Shot",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -7222,7 +7222,7 @@
     "animBack": null,
     "artwork": "/original/o095-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 92,
     "framesFront": [
       "/original/o095-front.png",
@@ -7259,9 +7259,9 @@
     ],
     "moves": [
       {
-        "id": 20047,
-        "name": "Swarm Pincer",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20048,
@@ -7269,14 +7269,14 @@
         "level": 14
       },
       {
-        "id": 20019,
-        "name": "Thorn Lash",
-        "level": 20
+        "id": 20045,
+        "name": "Swarm Shot",
+        "level": 22
       },
       {
-        "id": 20064,
-        "name": "Shadow Charge",
-        "level": 26
+        "id": 20047,
+        "name": "Swarm Pincer",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -7299,7 +7299,7 @@
     "animBack": null,
     "artwork": "/original/o096-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 125,
     "framesFront": [
       "/original/o096-front.png",
@@ -7336,9 +7336,9 @@
     ],
     "moves": [
       {
-        "id": 20047,
-        "name": "Swarm Pincer",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20048,
@@ -7346,14 +7346,14 @@
         "level": 14
       },
       {
-        "id": 20019,
-        "name": "Thorn Lash",
-        "level": 20
+        "id": 20045,
+        "name": "Swarm Shot",
+        "level": 22
       },
       {
-        "id": 20064,
-        "name": "Shadow Charge",
-        "level": 26
+        "id": 20047,
+        "name": "Swarm Pincer",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -7374,7 +7374,7 @@
     "animBack": null,
     "artwork": "/original/o097-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 126,
     "framesFront": [
       "/original/o097-front.png",
@@ -7410,24 +7410,24 @@
     ],
     "moves": [
       {
-        "id": 20037,
-        "name": "Gale Shot",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
-        "id": 20038,
-        "name": "Gale Gust",
+        "id": 20040,
+        "name": "Gale Rush",
         "level": 14
       },
       {
-        "id": 20025,
-        "name": "Combat Shot",
-        "level": 20
+        "id": 20037,
+        "name": "Gale Shot",
+        "level": 22
       },
       {
-        "id": 20070,
-        "name": "Battle Rouse",
-        "level": 26
+        "id": 20039,
+        "name": "Gale Peck",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -7450,7 +7450,7 @@
     "animBack": null,
     "artwork": "/original/o098-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 35,
     "framesFront": [
       "/original/o098-front.png",
@@ -7487,24 +7487,24 @@
     ],
     "moves": [
       {
-        "id": 20039,
-        "name": "Gale Peck",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
-        "id": 20040,
-        "name": "Gale Rush",
+        "id": 20038,
+        "name": "Gale Gust",
         "level": 14
       },
       {
-        "id": 20027,
-        "name": "Combat Strike",
-        "level": 20
+        "id": 20039,
+        "name": "Gale Peck",
+        "level": 22
       },
       {
-        "id": 20072,
-        "name": "Adrenal Surge",
-        "level": 26
+        "id": 20037,
+        "name": "Gale Shot",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -7525,7 +7525,7 @@
     "animBack": null,
     "artwork": "/original/o099-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 36,
     "framesFront": [
       "/original/o099-front.png",
@@ -7561,9 +7561,9 @@
     ],
     "moves": [
       {
-        "id": 20051,
-        "name": "Boulder Crush",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20052,
@@ -7571,14 +7571,14 @@
         "level": 14
       },
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 20
+        "id": 20049,
+        "name": "Boulder Cannon",
+        "level": 22
       },
       {
-        "id": 20069,
-        "name": "Aegis Ward",
-        "level": 26
+        "id": 20051,
+        "name": "Boulder Crush",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -7601,7 +7601,7 @@
     "animBack": null,
     "artwork": "/original/o100-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 117,
     "framesFront": [
       "/original/o100-front.png",
@@ -7638,9 +7638,9 @@
     ],
     "moves": [
       {
-        "id": 20051,
-        "name": "Boulder Crush",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20052,
@@ -7650,12 +7650,12 @@
       {
         "id": 20035,
         "name": "Terra Swipe",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20069,
-        "name": "Aegis Ward",
-        "level": 26
+        "id": 20051,
+        "name": "Boulder Crush",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -7676,7 +7676,7 @@
     "animBack": null,
     "artwork": "/original/o101-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 118,
     "framesFront": [
       "/original/o101-front.png",
@@ -7713,9 +7713,9 @@
     ],
     "moves": [
       {
-        "id": 20041,
-        "name": "Mind Beam",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20042,
@@ -7723,14 +7723,14 @@
         "level": 14
       },
       {
-        "id": 20025,
-        "name": "Combat Shot",
-        "level": 20
+        "id": 20043,
+        "name": "Mind Smash",
+        "level": 22
       },
       {
-        "id": 20054,
-        "name": "Phantom Veil",
-        "level": 26
+        "id": 20041,
+        "name": "Mind Beam",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -7753,7 +7753,7 @@
     "animBack": null,
     "artwork": "/original/o102-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 13,
     "framesFront": [
       "/original/o102-front.png",
@@ -7790,9 +7790,9 @@
     ],
     "moves": [
       {
-        "id": 20041,
-        "name": "Mind Beam",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20042,
@@ -7800,14 +7800,14 @@
         "level": 14
       },
       {
-        "id": 20025,
-        "name": "Combat Shot",
-        "level": 20
+        "id": 20043,
+        "name": "Mind Smash",
+        "level": 22
       },
       {
-        "id": 20054,
-        "name": "Phantom Veil",
-        "level": 26
+        "id": 20041,
+        "name": "Mind Beam",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -7828,7 +7828,7 @@
     "animBack": null,
     "artwork": "/original/o103-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 14,
     "framesFront": [
       "/original/o103-front.png",
@@ -7864,9 +7864,9 @@
     ],
     "moves": [
       {
-        "id": 20041,
-        "name": "Mind Beam",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20042,
@@ -7874,14 +7874,14 @@
         "level": 14
       },
       {
-        "id": 20025,
-        "name": "Combat Shot",
-        "level": 20
+        "id": 20043,
+        "name": "Mind Smash",
+        "level": 22
       },
       {
-        "id": 20054,
-        "name": "Phantom Veil",
-        "level": 26
+        "id": 20041,
+        "name": "Mind Beam",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -7904,7 +7904,7 @@
     "animBack": null,
     "artwork": "/original/o104-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 44,
     "framesFront": [
       "/original/o104-front.png",
@@ -7942,9 +7942,9 @@
     ],
     "moves": [
       {
-        "id": 20041,
-        "name": "Mind Beam",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20042,
@@ -7954,12 +7954,12 @@
       {
         "id": 20001,
         "name": "Echo Shot",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20025,
-        "name": "Combat Shot",
-        "level": 26
+        "id": 20041,
+        "name": "Mind Beam",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -7980,7 +7980,7 @@
     "animBack": null,
     "artwork": "/original/o105-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 45,
     "framesFront": [
       "/original/o105-front.png",
@@ -8017,9 +8017,9 @@
     ],
     "moves": [
       {
-        "id": 20043,
-        "name": "Mind Smash",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20044,
@@ -8027,14 +8027,14 @@
         "level": 14
       },
       {
-        "id": 20027,
-        "name": "Combat Strike",
-        "level": 20
+        "id": 20041,
+        "name": "Mind Beam",
+        "level": 22
       },
       {
-        "id": 20056,
-        "name": "Phantom Charge",
-        "level": 26
+        "id": 20043,
+        "name": "Mind Smash",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -8057,7 +8057,7 @@
     "animBack": null,
     "artwork": "/original/o106-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 64,
     "framesFront": [
       "/original/o106-front.png",
@@ -8095,9 +8095,9 @@
     ],
     "moves": [
       {
-        "id": 20043,
-        "name": "Mind Smash",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20044,
@@ -8107,12 +8107,12 @@
       {
         "id": 20027,
         "name": "Combat Strike",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20056,
-        "name": "Phantom Charge",
-        "level": 26
+        "id": 20043,
+        "name": "Mind Smash",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -8133,7 +8133,7 @@
     "animBack": null,
     "artwork": "/original/o107-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 65,
     "framesFront": [
       "/original/o107-front.png",
@@ -8170,9 +8170,9 @@
     ],
     "moves": [
       {
-        "id": 20041,
-        "name": "Mind Beam",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20042,
@@ -8180,14 +8180,14 @@
         "level": 14
       },
       {
-        "id": 20025,
-        "name": "Combat Shot",
-        "level": 20
+        "id": 20043,
+        "name": "Mind Smash",
+        "level": 22
       },
       {
-        "id": 20054,
-        "name": "Phantom Veil",
-        "level": 26
+        "id": 20041,
+        "name": "Mind Beam",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -8210,7 +8210,7 @@
     "animBack": null,
     "artwork": "/original/o108-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 89,
     "framesFront": [
       "/original/o108-front.png",
@@ -8246,9 +8246,9 @@
     ],
     "moves": [
       {
-        "id": 20041,
-        "name": "Mind Beam",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20042,
@@ -8256,14 +8256,14 @@
         "level": 14
       },
       {
-        "id": 20025,
-        "name": "Combat Shot",
-        "level": 20
+        "id": 20043,
+        "name": "Mind Smash",
+        "level": 22
       },
       {
-        "id": 20054,
-        "name": "Phantom Veil",
-        "level": 26
+        "id": 20041,
+        "name": "Mind Beam",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -8284,7 +8284,7 @@
     "animBack": null,
     "artwork": "/original/o109-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 90,
     "framesFront": [
       "/original/o109-front.png",
@@ -8320,9 +8320,9 @@
     ],
     "moves": [
       {
-        "id": 20031,
-        "name": "Venom Jab",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20032,
@@ -8330,14 +8330,14 @@
         "level": 14
       },
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 20
+        "id": 20029,
+        "name": "Venom Shot",
+        "level": 22
       },
       {
-        "id": 20069,
-        "name": "Aegis Ward",
-        "level": 26
+        "id": 20031,
+        "name": "Venom Jab",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -8360,7 +8360,7 @@
     "animBack": null,
     "artwork": "/original/o110-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 8,
     "framesFront": [
       "/original/o110-front.png",
@@ -8397,9 +8397,9 @@
     ],
     "moves": [
       {
-        "id": 20031,
-        "name": "Venom Jab",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20032,
@@ -8407,14 +8407,14 @@
         "level": 14
       },
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 20
+        "id": 20029,
+        "name": "Venom Shot",
+        "level": 22
       },
       {
-        "id": 20069,
-        "name": "Aegis Ward",
-        "level": 26
+        "id": 20031,
+        "name": "Venom Jab",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -8435,7 +8435,7 @@
     "animBack": null,
     "artwork": "/original/o111-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 9,
     "framesFront": [
       "/original/o111-front.png",
@@ -8472,24 +8472,24 @@
     ],
     "moves": [
       {
-        "id": 20031,
-        "name": "Venom Jab",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
-        "id": 20032,
-        "name": "Venom Slam",
+        "id": 20030,
+        "name": "Venom Cloud",
         "level": 14
       },
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 20
+        "id": 20031,
+        "name": "Venom Jab",
+        "level": 22
       },
       {
-        "id": 20044,
-        "name": "Mind Charge",
-        "level": 26
+        "id": 20029,
+        "name": "Venom Shot",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -8512,7 +8512,7 @@
     "animBack": null,
     "artwork": "/original/o112-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 54,
     "framesFront": [
       "/original/o112-front.png",
@@ -8550,9 +8550,9 @@
     ],
     "moves": [
       {
-        "id": 20031,
-        "name": "Venom Jab",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20032,
@@ -8562,12 +8562,12 @@
       {
         "id": 20011,
         "name": "Tidal Jab",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 26
+        "id": 20031,
+        "name": "Venom Jab",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -8588,7 +8588,7 @@
     "animBack": null,
     "artwork": "/original/o113-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 55,
     "framesFront": [
       "/original/o113-front.png",
@@ -8624,24 +8624,24 @@
     ],
     "moves": [
       {
-        "id": 20029,
-        "name": "Venom Shot",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
-        "id": 20030,
-        "name": "Venom Cloud",
+        "id": 20032,
+        "name": "Venom Slam",
         "level": 14
       },
       {
-        "id": 20033,
-        "name": "Terra Cannon",
-        "level": 20
+        "id": 20029,
+        "name": "Venom Shot",
+        "level": 22
       },
       {
-        "id": 20070,
-        "name": "Battle Rouse",
-        "level": 26
+        "id": 20031,
+        "name": "Venom Jab",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -8664,7 +8664,7 @@
     "animBack": null,
     "artwork": "/original/o114-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 95,
     "framesFront": [
       "/original/o114-front.png",
@@ -8702,9 +8702,9 @@
     ],
     "moves": [
       {
-        "id": 20031,
-        "name": "Venom Jab",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20032,
@@ -8714,12 +8714,12 @@
       {
         "id": 20011,
         "name": "Tidal Jab",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20072,
-        "name": "Adrenal Surge",
-        "level": 26
+        "id": 20031,
+        "name": "Venom Jab",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -8740,7 +8740,7 @@
     "animBack": null,
     "artwork": "/original/o115-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 96,
     "framesFront": [
       "/original/o115-front.png",
@@ -8777,9 +8777,9 @@
     ],
     "moves": [
       {
-        "id": 20031,
-        "name": "Venom Jab",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20032,
@@ -8787,14 +8787,14 @@
         "level": 14
       },
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 20
+        "id": 20029,
+        "name": "Venom Shot",
+        "level": 22
       },
       {
-        "id": 20044,
-        "name": "Mind Charge",
-        "level": 26
+        "id": 20031,
+        "name": "Venom Jab",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -8817,7 +8817,7 @@
     "animBack": null,
     "artwork": "/original/o116-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 37,
     "framesFront": [
       "/original/o116-front.png",
@@ -8853,9 +8853,9 @@
     ],
     "moves": [
       {
-        "id": 20031,
-        "name": "Venom Jab",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20032,
@@ -8863,14 +8863,14 @@
         "level": 14
       },
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 20
+        "id": 20029,
+        "name": "Venom Shot",
+        "level": 22
       },
       {
-        "id": 20044,
-        "name": "Mind Charge",
-        "level": 26
+        "id": 20031,
+        "name": "Venom Jab",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -8891,7 +8891,7 @@
     "animBack": null,
     "artwork": "/original/o117-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 38,
     "framesFront": [
       "/original/o117-front.png",
@@ -8928,9 +8928,9 @@
     ],
     "moves": [
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20036,
@@ -8938,14 +8938,14 @@
         "level": 14
       },
       {
-        "id": 20051,
-        "name": "Boulder Crush",
-        "level": 20
+        "id": 20033,
+        "name": "Terra Cannon",
+        "level": 22
       },
       {
-        "id": 20008,
-        "name": "Flame Charge",
-        "level": 26
+        "id": 20035,
+        "name": "Terra Swipe",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -8968,7 +8968,7 @@
     "animBack": null,
     "artwork": "/original/o118-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 23,
     "framesFront": [
       "/original/o118-front.png",
@@ -9006,9 +9006,9 @@
     ],
     "moves": [
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20036,
@@ -9018,12 +9018,12 @@
       {
         "id": 20003,
         "name": "Echo Pound",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20051,
-        "name": "Boulder Crush",
-        "level": 26
+        "id": 20035,
+        "name": "Terra Swipe",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -9044,7 +9044,7 @@
     "animBack": null,
     "artwork": "/original/o119-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 24,
     "framesFront": [
       "/original/o119-front.png",
@@ -9081,9 +9081,9 @@
     ],
     "moves": [
       {
-        "id": 20051,
-        "name": "Boulder Crush",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20052,
@@ -9091,14 +9091,14 @@
         "level": 14
       },
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 20
+        "id": 20049,
+        "name": "Boulder Cannon",
+        "level": 22
       },
       {
-        "id": 20069,
-        "name": "Aegis Ward",
-        "level": 26
+        "id": 20051,
+        "name": "Boulder Crush",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -9121,7 +9121,7 @@
     "animBack": null,
     "artwork": "/original/o120-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 21,
     "framesFront": [
       "/original/o120-front.png",
@@ -9159,9 +9159,9 @@
     ],
     "moves": [
       {
-        "id": 20051,
-        "name": "Boulder Crush",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20052,
@@ -9171,12 +9171,12 @@
       {
         "id": 20067,
         "name": "Iron Chop",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20071,
-        "name": "Stonewall",
-        "level": 26
+        "id": 20051,
+        "name": "Boulder Crush",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -9197,7 +9197,7 @@
     "animBack": null,
     "artwork": "/original/o121-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 22,
     "framesFront": [
       "/original/o121-front.png",
@@ -9233,9 +9233,9 @@
     ],
     "moves": [
       {
-        "id": 20007,
-        "name": "Flame Claw",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20008,
@@ -9243,14 +9243,14 @@
         "level": 14
       },
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 20
+        "id": 20005,
+        "name": "Flame Bolt",
+        "level": 22
       },
       {
-        "id": 20052,
-        "name": "Boulder Slam",
-        "level": 26
+        "id": 20007,
+        "name": "Flame Claw",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -9273,7 +9273,7 @@
     "animBack": null,
     "artwork": "/original/o122-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 115,
     "framesFront": [
       "/original/o122-front.png",
@@ -9311,9 +9311,9 @@
     ],
     "moves": [
       {
-        "id": 20007,
-        "name": "Flame Claw",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20008,
@@ -9323,12 +9323,12 @@
       {
         "id": 20063,
         "name": "Shadow Bite",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 26
+        "id": 20007,
+        "name": "Flame Claw",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -9349,7 +9349,7 @@
     "animBack": null,
     "artwork": "/original/o123-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 116,
     "framesFront": [
       "/original/o123-front.png",
@@ -9386,9 +9386,9 @@
     ],
     "moves": [
       {
-        "id": 20005,
-        "name": "Flame Bolt",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20006,
@@ -9396,14 +9396,14 @@
         "level": 14
       },
       {
-        "id": 20033,
-        "name": "Terra Cannon",
-        "level": 20
+        "id": 20007,
+        "name": "Flame Claw",
+        "level": 22
       },
       {
-        "id": 20050,
-        "name": "Boulder Fracture",
-        "level": 26
+        "id": 20005,
+        "name": "Flame Bolt",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -9426,7 +9426,7 @@
     "animBack": null,
     "artwork": "/original/o124-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 19,
     "framesFront": [
       "/original/o124-front.png",
@@ -9464,9 +9464,9 @@
     ],
     "moves": [
       {
-        "id": 20005,
-        "name": "Flame Bolt",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20006,
@@ -9476,12 +9476,12 @@
       {
         "id": 20037,
         "name": "Gale Shot",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20033,
-        "name": "Terra Cannon",
-        "level": 26
+        "id": 20005,
+        "name": "Flame Bolt",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -9502,7 +9502,7 @@
     "animBack": null,
     "artwork": "/original/o125-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 20,
     "framesFront": [
       "/original/o125-front.png",
@@ -9538,24 +9538,24 @@
     ],
     "moves": [
       {
-        "id": 20015,
-        "name": "Volt Jab",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
-        "id": 20016,
-        "name": "Volt Dash",
+        "id": 20014,
+        "name": "Volt Storm",
         "level": 14
       },
       {
-        "id": 20067,
-        "name": "Iron Chop",
-        "level": 20
+        "id": 20015,
+        "name": "Volt Jab",
+        "level": 22
       },
       {
-        "id": 20072,
-        "name": "Adrenal Surge",
-        "level": 26
+        "id": 20013,
+        "name": "Volt Bolt",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -9578,7 +9578,7 @@
     "animBack": null,
     "artwork": "/original/o126-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 33,
     "framesFront": [
       "/original/o126-front.png",
@@ -9616,9 +9616,9 @@
     ],
     "moves": [
       {
-        "id": 20013,
-        "name": "Volt Bolt",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20014,
@@ -9628,12 +9628,12 @@
       {
         "id": 20037,
         "name": "Gale Shot",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20070,
-        "name": "Battle Rouse",
-        "level": 26
+        "id": 20013,
+        "name": "Volt Bolt",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -9654,7 +9654,7 @@
     "animBack": null,
     "artwork": "/original/o127-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 34,
     "framesFront": [
       "/original/o127-front.png",
@@ -9690,9 +9690,9 @@
     ],
     "moves": [
       {
-        "id": 20023,
-        "name": "Frost Shard",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20024,
@@ -9700,14 +9700,14 @@
         "level": 14
       },
       {
-        "id": 20039,
-        "name": "Gale Peck",
-        "level": 20
+        "id": 20021,
+        "name": "Frost Beam",
+        "level": 22
       },
       {
-        "id": 20071,
-        "name": "Stonewall",
-        "level": 26
+        "id": 20023,
+        "name": "Frost Shard",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -9730,7 +9730,7 @@
     "animBack": null,
     "artwork": "/original/o128-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 39,
     "framesFront": [
       "/original/o128-front.png",
@@ -9767,9 +9767,9 @@
     ],
     "moves": [
       {
-        "id": 20023,
-        "name": "Frost Shard",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20024,
@@ -9777,14 +9777,14 @@
         "level": 14
       },
       {
-        "id": 20039,
-        "name": "Gale Peck",
-        "level": 20
+        "id": 20021,
+        "name": "Frost Beam",
+        "level": 22
       },
       {
-        "id": 20069,
-        "name": "Aegis Ward",
-        "level": 26
+        "id": 20023,
+        "name": "Frost Shard",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -9805,7 +9805,7 @@
     "animBack": null,
     "artwork": "/original/o129-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 40,
     "framesFront": [
       "/original/o129-front.png",
@@ -9841,9 +9841,9 @@
     ],
     "moves": [
       {
-        "id": 20059,
-        "name": "Draco Rend",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20060,
@@ -9851,14 +9851,14 @@
         "level": 14
       },
       {
-        "id": 20007,
-        "name": "Flame Claw",
-        "level": 20
+        "id": 20057,
+        "name": "Draco Pulse",
+        "level": 22
       },
       {
-        "id": 20040,
-        "name": "Gale Rush",
-        "level": 26
+        "id": 20059,
+        "name": "Draco Rend",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -9881,7 +9881,7 @@
     "animBack": null,
     "artwork": "/original/o130-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 28,
     "framesFront": [
       "/original/o130-front.png",
@@ -9918,9 +9918,9 @@
     ],
     "moves": [
       {
-        "id": 20059,
-        "name": "Draco Rend",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20060,
@@ -9928,14 +9928,14 @@
         "level": 14
       },
       {
-        "id": 20007,
-        "name": "Flame Claw",
-        "level": 20
+        "id": 20057,
+        "name": "Draco Pulse",
+        "level": 22
       },
       {
-        "id": 20040,
-        "name": "Gale Rush",
-        "level": 26
+        "id": 20059,
+        "name": "Draco Rend",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -9956,7 +9956,7 @@
     "animBack": null,
     "artwork": "/original/o131-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 29,
     "framesFront": [
       "/original/o131-front.png",
@@ -9993,9 +9993,9 @@
     ],
     "moves": [
       {
-        "id": 20011,
-        "name": "Tidal Jab",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20012,
@@ -10005,12 +10005,12 @@
       {
         "id": 20003,
         "name": "Echo Pound",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20023,
-        "name": "Frost Shard",
-        "level": 26
+        "id": 20011,
+        "name": "Tidal Jab",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -10031,7 +10031,7 @@
     "animBack": null,
     "artwork": "/original/o132-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 25,
     "framesFront": [
       "/original/o132-front.png",
@@ -10068,9 +10068,9 @@
     ],
     "moves": [
       {
-        "id": 20009,
-        "name": "Tidal Cannon",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20010,
@@ -10078,14 +10078,14 @@
         "level": 14
       },
       {
-        "id": 20021,
-        "name": "Frost Beam",
-        "level": 20
+        "id": 20011,
+        "name": "Tidal Jab",
+        "level": 22
       },
       {
-        "id": 20034,
-        "name": "Terra Quake",
-        "level": 26
+        "id": 20009,
+        "name": "Tidal Cannon",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -10106,7 +10106,7 @@
     "animBack": null,
     "artwork": "/original/o133-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 75,
     "framesFront": [
       "/original/o133-front.png",
@@ -10144,9 +10144,9 @@
     ],
     "moves": [
       {
-        "id": 20031,
-        "name": "Venom Jab",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20032,
@@ -10156,12 +10156,12 @@
       {
         "id": 20011,
         "name": "Tidal Jab",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20071,
-        "name": "Stonewall",
-        "level": 26
+        "id": 20031,
+        "name": "Venom Jab",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -10182,7 +10182,7 @@
     "animBack": null,
     "artwork": "/original/o134-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 81,
     "framesFront": [
       "/original/o134-front.png",
@@ -10219,9 +10219,9 @@
     ],
     "moves": [
       {
-        "id": 20019,
-        "name": "Thorn Lash",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20020,
@@ -10231,12 +10231,12 @@
       {
         "id": 20003,
         "name": "Echo Pound",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 26
+        "id": 20019,
+        "name": "Thorn Lash",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -10257,7 +10257,7 @@
     "animBack": null,
     "artwork": "/original/o135-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 80,
     "framesFront": [
       "/original/o135-front.png",
@@ -10295,24 +10295,24 @@
     ],
     "moves": [
       {
-        "id": 20001,
-        "name": "Echo Shot",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
-        "id": 20002,
-        "name": "Echo Burst",
+        "id": 20004,
+        "name": "Echo Tackle",
         "level": 14
       },
       {
-        "id": 20021,
-        "name": "Frost Beam",
-        "level": 20
+        "id": 20023,
+        "name": "Frost Shard",
+        "level": 22
       },
       {
-        "id": 20070,
-        "name": "Battle Rouse",
-        "level": 26
+        "id": 20003,
+        "name": "Echo Pound",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -10333,7 +10333,7 @@
     "animBack": null,
     "artwork": "/original/o136-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 41,
     "framesFront": [
       "/original/o136-front.png",
@@ -10371,9 +10371,9 @@
     ],
     "moves": [
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20036,
@@ -10383,12 +10383,12 @@
       {
         "id": 20051,
         "name": "Boulder Crush",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20069,
-        "name": "Aegis Ward",
-        "level": 26
+        "id": 20035,
+        "name": "Terra Swipe",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -10409,7 +10409,7 @@
     "animBack": null,
     "artwork": "/original/o137-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 114,
     "framesFront": [
       "/original/o137-front.png",
@@ -10446,9 +10446,9 @@
     ],
     "moves": [
       {
-        "id": 20045,
-        "name": "Swarm Shot",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20046,
@@ -10458,12 +10458,12 @@
       {
         "id": 20013,
         "name": "Volt Bolt",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20017,
-        "name": "Thorn Ray",
-        "level": 26
+        "id": 20045,
+        "name": "Swarm Shot",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -10484,7 +10484,7 @@
     "animBack": null,
     "artwork": "/original/o138-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 79,
     "framesFront": [
       "/original/o138-front.png",
@@ -10522,24 +10522,24 @@
     ],
     "moves": [
       {
-        "id": 20063,
-        "name": "Shadow Bite",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
-        "id": 20064,
-        "name": "Shadow Charge",
+        "id": 20062,
+        "name": "Shadow Void",
         "level": 14
       },
       {
-        "id": 20039,
-        "name": "Gale Peck",
-        "level": 20
+        "id": 20037,
+        "name": "Gale Shot",
+        "level": 22
       },
       {
-        "id": 20072,
-        "name": "Adrenal Surge",
-        "level": 26
+        "id": 20061,
+        "name": "Shadow Pulse",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -10560,7 +10560,7 @@
     "animBack": null,
     "artwork": "/original/o139-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 100,
     "framesFront": [
       "/original/o139-front.png",
@@ -10598,9 +10598,9 @@
     ],
     "moves": [
       {
-        "id": 20067,
-        "name": "Iron Chop",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20068,
@@ -10610,12 +10610,12 @@
       {
         "id": 20043,
         "name": "Mind Smash",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20071,
-        "name": "Stonewall",
-        "level": 26
+        "id": 20067,
+        "name": "Iron Chop",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -10636,7 +10636,7 @@
     "animBack": null,
     "artwork": "/original/o140-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 140,
     "framesFront": [
       "/original/o140-front.png",
@@ -10674,9 +10674,9 @@
     ],
     "moves": [
       {
-        "id": 20007,
-        "name": "Flame Claw",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20008,
@@ -10686,12 +10686,12 @@
       {
         "id": 20051,
         "name": "Boulder Crush",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 26
+        "id": 20007,
+        "name": "Flame Claw",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -10712,7 +10712,7 @@
     "animBack": null,
     "artwork": "/original/o141-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 141,
     "framesFront": [
       "/original/o141-front.png",
@@ -10749,9 +10749,9 @@
     ],
     "moves": [
       {
-        "id": 20009,
-        "name": "Tidal Cannon",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20010,
@@ -10761,12 +10761,12 @@
       {
         "id": 20057,
         "name": "Draco Pulse",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20021,
-        "name": "Frost Beam",
-        "level": 26
+        "id": 20009,
+        "name": "Tidal Cannon",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -10787,7 +10787,7 @@
     "animBack": null,
     "artwork": "/original/o142-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 142,
     "framesFront": [
       "/original/o142-front.png",
@@ -10824,24 +10824,24 @@
     ],
     "moves": [
       {
-        "id": 20015,
-        "name": "Volt Jab",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
-        "id": 20016,
-        "name": "Volt Dash",
+        "id": 20014,
+        "name": "Volt Storm",
         "level": 14
       },
       {
-        "id": 20039,
-        "name": "Gale Peck",
-        "level": 20
+        "id": 20037,
+        "name": "Gale Shot",
+        "level": 22
       },
       {
-        "id": 20072,
-        "name": "Adrenal Surge",
-        "level": 26
+        "id": 20013,
+        "name": "Volt Bolt",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -10862,7 +10862,7 @@
     "animBack": null,
     "artwork": "/original/o143-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 143,
     "framesFront": [
       "/original/o143-front.png",
@@ -10899,9 +10899,9 @@
     ],
     "moves": [
       {
-        "id": 20035,
-        "name": "Terra Swipe",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20036,
@@ -10911,12 +10911,12 @@
       {
         "id": 20051,
         "name": "Boulder Crush",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20071,
-        "name": "Stonewall",
-        "level": 26
+        "id": 20035,
+        "name": "Terra Swipe",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -10937,7 +10937,7 @@
     "animBack": null,
     "artwork": "/original/o144-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 144,
     "framesFront": [
       "/original/o144-front.png",
@@ -10974,9 +10974,9 @@
     ],
     "moves": [
       {
-        "id": 20009,
-        "name": "Tidal Cannon",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20010,
@@ -10986,12 +10986,12 @@
       {
         "id": 20021,
         "name": "Frost Beam",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20034,
-        "name": "Terra Quake",
-        "level": 26
+        "id": 20009,
+        "name": "Tidal Cannon",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -11012,7 +11012,7 @@
     "animBack": null,
     "artwork": "/original/o145-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 145,
     "framesFront": [
       "/original/o145-front.png",
@@ -11050,9 +11050,9 @@
     ],
     "moves": [
       {
-        "id": 20063,
-        "name": "Shadow Bite",
-        "level": 8
+        "id": 20070,
+        "name": "Battle Rouse",
+        "level": 1
       },
       {
         "id": 20064,
@@ -11062,12 +11062,12 @@
       {
         "id": 20059,
         "name": "Draco Rend",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20055,
-        "name": "Phantom Claw",
-        "level": 26
+        "id": 20063,
+        "name": "Shadow Bite",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -11088,7 +11088,7 @@
     "animBack": null,
     "artwork": "/original/o146-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 146,
     "framesFront": [
       "/original/o146-front.png",
@@ -11125,9 +11125,9 @@
     ],
     "moves": [
       {
-        "id": 20041,
-        "name": "Mind Beam",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
         "id": 20042,
@@ -11137,12 +11137,12 @@
       {
         "id": 20057,
         "name": "Draco Pulse",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20025,
-        "name": "Combat Shot",
-        "level": 26
+        "id": 20041,
+        "name": "Mind Beam",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -11163,7 +11163,7 @@
     "animBack": null,
     "artwork": "/original/o147-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 147,
     "framesFront": [
       "/original/o147-front.png",
@@ -11201,9 +11201,9 @@
     ],
     "moves": [
       {
-        "id": 20017,
-        "name": "Thorn Ray",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20018,
@@ -11211,14 +11211,14 @@
         "level": 14
       },
       {
-        "id": 20069,
-        "name": "Aegis Ward",
-        "level": 20
+        "id": 20041,
+        "name": "Mind Beam",
+        "level": 22
       },
       {
-        "id": 20070,
-        "name": "Battle Rouse",
-        "level": 26
+        "id": 20017,
+        "name": "Thorn Ray",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -11239,7 +11239,7 @@
     "animBack": null,
     "artwork": "/original/o148-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 148,
     "framesFront": [
       "/original/o148-front.png",
@@ -11276,9 +11276,9 @@
     ],
     "moves": [
       {
-        "id": 20047,
-        "name": "Swarm Pincer",
-        "level": 8
+        "id": 20071,
+        "name": "Stonewall",
+        "level": 1
       },
       {
         "id": 20048,
@@ -11288,12 +11288,12 @@
       {
         "id": 20067,
         "name": "Iron Chop",
-        "level": 20
+        "level": 22
       },
       {
-        "id": 20071,
-        "name": "Stonewall",
-        "level": 26
+        "id": 20047,
+        "name": "Swarm Pincer",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -11314,7 +11314,7 @@
     "animBack": null,
     "artwork": "/original/o149-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 149,
     "framesFront": [
       "/original/o149-front.png",
@@ -11351,24 +11351,24 @@
     ],
     "moves": [
       {
-        "id": 20003,
-        "name": "Echo Pound",
-        "level": 8
+        "id": 20072,
+        "name": "Adrenal Surge",
+        "level": 1
       },
       {
-        "id": 20004,
-        "name": "Echo Tackle",
+        "id": 20002,
+        "name": "Echo Burst",
         "level": 14
       },
       {
-        "id": 20043,
-        "name": "Mind Smash",
-        "level": 20
+        "id": 20041,
+        "name": "Mind Beam",
+        "level": 22
       },
       {
-        "id": 20027,
-        "name": "Combat Strike",
-        "level": 26
+        "id": 20001,
+        "name": "Echo Shot",
+        "level": 34
       }
     ],
     "tmMoves": [],
@@ -11389,7 +11389,7 @@
     "animBack": null,
     "artwork": "/original/o150-front.png",
     "roster": "original",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "displayOrder": 150,
     "framesFront": [
       "/original/o150-front.png",

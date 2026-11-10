@@ -111,3 +111,49 @@ code {
         border-bottom-color: inherit;
     }
 }
+
+
+/* Dex entry idle: hard 2-frame swap for original creatures (GPU-driven, no JS timers). */
+@keyframes dexFrameSwap {
+  0%,
+  49.999% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+.dex-anim-a {
+  animation: dexFrameSwap 1.04s steps(1, end) infinite;
+}
+.dex-anim-b {
+  animation: dexFrameSwap 1.04s steps(1, end) infinite;
+  animation-delay: -0.52s;
+}
+
+/* Shiny card shimmer: a light sweep across the sprite while it animates. */
+@keyframes dexShimmer {
+  0% {
+    transform: translateX(-130%) skewX(-18deg);
+  }
+  60%,
+  100% {
+    transform: translateX(130%) skewX(-18deg);
+  }
+}
+.dex-shimmer {
+  background: linear-gradient(100deg, transparent 38%, rgba(255, 255, 255, 0.55) 50%, transparent 62%);
+  animation: dexShimmer 2.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dex-anim-a,
+  .dex-anim-b,
+  .dex-shimmer {
+    animation: none;
+  }
+  .dex-anim-b {
+    opacity: 0;
+  }
+}

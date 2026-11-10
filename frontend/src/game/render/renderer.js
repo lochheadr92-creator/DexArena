@@ -78,6 +78,27 @@ function entryOffsets(u, pf, s) {
   }
 }
 
+// Personality-matched faint/retreat, mirroring the send-out entrance. p is 0→1 faint progress.
+function exitOffsets(u, p, s, dir) {
+  switch (motionProfile(u)) {
+    case "heavy": // topples straight down with a squash
+    case "mech": {
+      const squash = p > 0.6 ? (p - 0.6) / 0.4 : 0;
+      return { dx: 0, dy: p * p * 20 * s, sx: 1 + squash * 0.18, sy: 1 - squash * 0.22 };
+    }
+    case "fly": // lurches up, then spirals down
+      return { dx: Math.sin(p * 9) * (1 - p) * 7 * s, dy: (-Math.sin(p * Math.PI * 0.5) * 8 + p * 20) * s, sx: 1, sy: 1 };
+    case "agile": // recoils backward then drops
+      return { dx: -dir * p * 14 * s, dy: p * 13 * s, sx: 1, sy: 1 };
+    case "aqua": // melts/sinks down
+      return { dx: 0, dy: p * 14 * s, sx: 1 - p * 0.25, sy: 1 - p * 0.1 };
+    case "ghost": // drifts up and expands as it vanishes
+      return { dx: Math.sin(p * 6) * (1 - p) * 5 * s, dy: -p * 18 * s, sx: 1 + p * 0.2, sy: 1 + p * 0.2 };
+    default: // slight backward lean while falling
+      return { dx: -dir * p * 6 * s, dy: 0, sx: 1, sy: 1 };
+  }
+}
+
 
 const tcolor = (t) => typeColors[t]?.bg || "#94a3b8";
 const ease = (t) => Math.min(1, Math.max(0, t));
@@ -325,6 +346,15 @@ export class BattleRenderer {
       alpha = 1 - p;
       dy += A.faint.dropPx * p;
       tint = { color: "#6b7280", alpha: 0.9 };
+      if (anim && !this.reducedMotion) {
+        const dir = u.side === "player" ? -1 : 1;
+        const io = exitOffsets(u, p, this.scalePx(), dir);
+        dx += io.dx;
+        dy += io.dy;
+        sx *= io.sx;
+        sy *= io.sy;
+        this.exitFlourishFx(u, p, now, fx);
+      }
     }
     if (u.state === "entering") {
       const elapsed = secToTicks(engine.switching.sec) - (u.entryUntil - state.tick);
@@ -351,9 +381,19 @@ export class BattleRenderer {
       const h = entry.height * scale;
       const flip = u.side === "player" ? u.facingX < 0 : u.facingX > 0;
       const shiny = u.side === "player" && state.shinyIds && state.shinyIds.has(u.creatureId);
+      // Keep the whole sprite on screen (visual only — the engine position is untouched).
+      let ax = x + dx;
+      let ay = y + dy + this.px(u.radius) * 0.5;
+      const pad = 2;
+      const halfW = (w * Math.abs(sx)) / 2;
+      const spriteH = h * Math.abs(sy);
+      if (ay - spriteH < pad) ay = pad + spriteH;
+      if (ay > this.cssH - pad) ay = this.cssH - pad;
+      if (ax - halfW < pad) ax = pad + halfW;
+      if (ax + halfW > this.cssW - pad) ax = this.cssW - pad - halfW;
       ctx.save();
       ctx.globalAlpha = alpha;
-      ctx.translate(x + dx, y + dy + this.px(u.radius) * 0.5);
+      ctx.translate(ax, ay);
       ctx.scale(flip ? -sx : sx, sy);
       ctx.imageSmoothingEnabled = !!entry.smooth;
       if (shiny) ctx.filter = SHINY_FILTER;
@@ -386,6 +426,20 @@ export class BattleRenderer {
       if (this.gfx.typeParticles) this.particles.burst(u.pos.x, u.pos.y - 0.4, 6, { color: "#e2e8f0", shape: "smoke", speed: 2, maxLife: 0.35, size: 2.5, spread: Math.PI / 2 });
     }
   }
+
+  exitFlourishFx(u, p, now, fx) {
+    if (fx.exitKey !== u.faintUntil) {
+      fx.exitKey = u.faintUntil;
+      fx.exitBoom = false;
+    }
+    const prof = motionProfile(u);
+    if ((prof === "heavy" || prof === "mech") && !fx.exitBoom && p > 0.55) {
+      fx.exitBoom = true;
+      if (this.gfx.typeParticles) this.particles.burst(u.pos.x, u.pos.y, 12, { color: "#9ca3af", color2: "#6b7280", shape: "smoke", speed: 2.2, maxLife: 0.55, size: 4, gravity: -1, spread: Math.PI, angle: -Math.PI });
+      this.shake(3, 0.2, now);
+    }
+  }
+
 
   abilityPassive(state, u, x, y, now, fx) {
     const pv = passiveVisual(state, u);

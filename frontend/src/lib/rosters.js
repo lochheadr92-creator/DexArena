@@ -4,7 +4,7 @@ import { SAVE_KEY } from "@/lib/save";
 // The two independent rosters. Each keeps its own save file so progress never collides.
 export const ROSTERS = {
   pokemon: { id: "pokemon", name: "Pokémon", kind: "pokemon", total: MAX_ID, saveKey: SAVE_KEY, contentVersion: 5, hasGenerations: true },
-  original: { id: "original", name: "Original", kind: "original", total: 150, saveKey: "arenadex.save.original.v1", contentVersion: 1, hasGenerations: false },
+  original: { id: "original", name: "Original", kind: "original", total: 150, saveKey: "arenadex.save.original.v1", contentVersion: 2, hasGenerations: false },
 };
 
 export const ROSTER_IDS = Object.keys(ROSTERS);

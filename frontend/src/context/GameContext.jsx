@@ -33,6 +33,7 @@ export function GameProvider({ children }) {
   const pendingRef = useRef({});
   const flushTimer = useRef(null);
   const unlockedRef = useRef(new Set());
+  const runIdRef = useRef(0);
 
   const persist = useCallback((s) => persistSave(s, saveKeyRef.current), []);
 
@@ -44,7 +45,8 @@ export function GameProvider({ children }) {
   }, []);
 
   const queueCreature = useCallback(
-    (c) => {
+    (c, runId) => {
+      if (runId !== runIdRef.current) return;
       pendingRef.current[c.id] = c;
       if (!flushTimer.current) flushTimer.current = setTimeout(flush, 120);
     },
@@ -52,10 +54,11 @@ export function GameProvider({ children }) {
   );
 
   const sync = useCallback(
-    async (ids) => {
+    async (ids, runId = runIdRef.current) => {
       setProgress((p) => ({ ...p, status: "fetching", failed: [] }));
       const failed = [];
-      await fetchCreatures(ids, { onCreature: queueCreature, onError: (id) => failed.push(id) });
+      await fetchCreatures(ids, { onCreature: (c) => queueCreature(c, runId), onError: (id) => failed.push(id) });
+      if (runId !== runIdRef.current) return;
       flush();
       setProgress((p) => ({ ...p, status: failed.length ? "error" : "done", failed }));
     },
@@ -63,7 +66,7 @@ export function GameProvider({ children }) {
   );
 
   const patch = useCallback(
-    async (stale) => {
+    async (stale, runId = runIdRef.current) => {
       if (!stale.length) return;
       let done = 0;
       setProgress((p) => ({ ...p, patch: { done, total: stale.length } }));
@@ -73,11 +76,12 @@ export function GameProvider({ children }) {
       };
       await patchAbilities(stale, {
         onCreature: (c) => {
-          queueCreature(c);
+          queueCreature(c, runId);
           tick();
         },
         onError: tick,
       });
+      if (runId !== runIdRef.current) return;
       flush();
       setProgress((p) => ({ ...p, patch: null }));
     },
@@ -86,7 +90,7 @@ export function GameProvider({ children }) {
 
   // Load the active roster's creatures + save whenever the roster changes.
   useEffect(() => {
-    let cancelled = false;
+    const myRun = ++runIdRef.current;
     const roster = ROSTERS[rosterId];
     saveKeyRef.current = roster.saveKey;
     const loaded = loadSave(roster.saveKey);
@@ -100,28 +104,24 @@ export function GameProvider({ children }) {
     if (rosterId === "original") {
       setCreatures(loadOriginalCreatures());
       setProgress({ status: "done", failed: [], patch: null });
-      return () => {
-        cancelled = true;
-      };
+      return undefined;
     }
 
     setProgress({ status: "cache", failed: [], patch: null });
     (async () => {
       const cached = await loadCachedCreatures();
-      if (cancelled) return;
+      if (runIdRef.current !== myRun) return;
       const map = {};
       cached.forEach((c) => {
         map[c.id] = c;
       });
       setCreatures(map);
       const missing = ALL_IDS.filter((id) => !map[id]);
-      if (missing.length) await sync(missing);
+      if (missing.length) await sync(missing, myRun);
       else setProgress((p) => ({ ...p, status: "done", failed: [] }));
-      patch(cached.filter(needsAbilityPatch));
+      patch(cached.filter(needsAbilityPatch), myRun);
     })();
-    return () => {
-      cancelled = true;
-    };
+    return undefined;
   }, [rosterId, sync, patch]);
 
   const setRoster = useCallback(
