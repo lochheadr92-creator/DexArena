@@ -94,12 +94,12 @@ const Entry = ({ r, index }) => {
 };
 
 const AddFromLink = () => {
-  const { replays } = useGame();
+  const { replays, rosterId } = useGame();
   const [text, setText] = useState("");
   const [name, setName] = useState("");
   const add = () => {
     try {
-      const parsed = parseReplayLink(text);
+      const parsed = parseReplayLink(text, rosterId);
       const status = replays.add({ name: name.trim() || "Shared replay", ...parsed });
       if (status === "duplicate") toast.info("That replay is already in your gallery");
       else toast.success("Replay added", { description: status === "trimmed" ? "The oldest replay was removed to make room." : "Tap Watch to play it." });

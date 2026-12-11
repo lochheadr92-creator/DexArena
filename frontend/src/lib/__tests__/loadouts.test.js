@@ -74,6 +74,9 @@ describe("replay gallery", () => {
     expect(parsed.code).toBe(code);
     expect(parsed.meta).toMatchObject({ terrainId: "cavern", archetypeId: "tactician", slot: 3, mode: "import", winner: null, playerIds: TEAM });
     expect(parseReplayLink(code).code).toBe(code);
+    expect(() => parseReplayLink(code, "original")).toThrow(/retired roster/);
+    const originalCode = btoa(JSON.stringify({ ...payload, r: "original" }));
+    expect(parseReplayLink(originalCode, "original").code).toBe(originalCode);
     expect(() => parseReplayLink("not a replay")).toThrow();
     expect(() => parseReplayLink("")).toThrow();
   });

@@ -66,7 +66,7 @@ const Best = ({ today }) => {
 };
 
 export const DailyCard = () => {
-  const { daily, save, creatures, progress } = useGame();
+  const { daily, save, creatures } = useGame();
   const navigate = useNavigate();
   const resetIn = useResetCountdown();
   const ready = save.team.length === TEAM_SIZE;
@@ -102,8 +102,8 @@ export const DailyCard = () => {
       <div className="space-y-3 p-4">
         {!daily ? (
           <p className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-wider text-slate-400" data-testid="daily-loading">
-            {progress.status === "error" ? <AlertTriangle className="h-3.5 w-3.5 text-amber-300" /> : <Loader2 className="h-3.5 w-3.5 animate-spin text-fuchsia-300" />}
-            {progress.status === "error" ? "Retry the Dex sync to draft today's rival" : "Drafting today's rival…"}
+            <Loader2 className="h-3.5 w-3.5 animate-spin text-fuchsia-300" />
+            Drafting today's rival…
           </p>
         ) : (
           <>

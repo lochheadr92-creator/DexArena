@@ -1,11 +1,11 @@
 import { Search, X, Unlock } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { TYPES, TYPE_COLORS } from "@/lib/types";
-import { GEN_LABELS, titleCase } from "@/lib/format";
+import { titleCase } from "@/lib/format";
 import { DEX } from "@/constants/testIds/dex";
 import { AbilityFilter } from "@/components/AbilityFilter";
 
-export const EMPTY_FILTERS = { query: "", gen: 0, type: null, onlyUnlocked: false, ability: null };
+export const EMPTY_FILTERS = { query: "", type: null, onlyUnlocked: false, ability: null };
 
 const Chip = ({ active, onClick, children, testId, style, className }) => (
   <button
@@ -26,7 +26,7 @@ const Chip = ({ active, onClick, children, testId, style, className }) => (
   </button>
 );
 
-export const RosterFilters = ({ filters, setFilters, hasFilters, list = [], showGen = true }) => {
+export const RosterFilters = ({ filters, setFilters, hasFilters, list = [] }) => {
   const set = (patch) => setFilters((f) => ({ ...f, ...patch }));
 
   return (
@@ -53,19 +53,6 @@ export const RosterFilters = ({ filters, setFilters, hasFilters, list = [], show
       </div>
 
       <div className="flex items-center gap-1.5 overflow-x-auto scrollbar-hide">
-        {showGen && (
-          <>
-            <Chip testId={DEX.genFilter("all")} active={filters.gen === 0} onClick={() => set({ gen: 0 })}>
-              All Gens
-            </Chip>
-            {[1, 2, 3, 4].map((g) => (
-              <Chip key={g} testId={DEX.genFilter(g)} active={filters.gen === g} onClick={() => set({ gen: filters.gen === g ? 0 : g })}>
-                Gen {GEN_LABELS[g]}
-              </Chip>
-            ))}
-            <span className="mx-1 h-4 w-px shrink-0 bg-slate-800" />
-          </>
-        )}
         <Chip
           testId={DEX.unlockedFilter}
           active={filters.onlyUnlocked}

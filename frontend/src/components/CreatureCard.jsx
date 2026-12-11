@@ -18,7 +18,7 @@ export const CreatureCard = memo(function CreatureCard({ creature, locked, slot,
 
   const frames = creature.framesFront;
   const reducedMotion = useMemo(prefersReducedMotion, []);
-  const canAnim = !locked && Array.isArray(frames) && frames.length > 1 && !reducedMotion;
+  const canAnim = Array.isArray(frames) && frames.length > 1 && !reducedMotion;
   const [active, setActive] = useState(false);
   const [frameIdx, setFrameIdx] = useState(0);
 
@@ -81,9 +81,7 @@ export const CreatureCard = memo(function CreatureCard({ creature, locked, slot,
       data-animating={active && canAnim}
       className={cn(
         "group relative flex min-h-[118px] select-none flex-col items-center justify-between rounded-xl border p-2 transition-[transform,border-color,background-color,box-shadow] duration-200 active:scale-95",
-        locked
-          ? "border-slate-900 bg-slate-950/90 opacity-75"
-          : "cursor-pointer border-slate-800 bg-slate-900/80 hover:border-blue-500/50 hover:bg-slate-800/90",
+        "cursor-pointer border-slate-800 bg-slate-900/80 hover:border-blue-500/50 hover:bg-slate-800/90",
         selected && "border-blue-400/80 bg-blue-950/40 shadow-[0_0_14px_rgba(59,130,246,0.35)] ring-1 ring-blue-500",
       )}
     >
@@ -105,14 +103,14 @@ export const CreatureCard = memo(function CreatureCard({ creature, locked, slot,
       </div>
 
       <div className="relative flex h-14 w-14 items-center justify-center">
-        <SpriteImg src={spriteSrc} alt={creature.displayName} locked={locked} shiny={shiny} className="h-14 w-14" />
+        <SpriteImg src={spriteSrc} alt={creature.displayName} shiny={shiny} className="h-14 w-14" />
         {shiny && (
           <span className="absolute -right-1 -top-1 rounded-full bg-amber-400/90 p-0.5 text-slate-900 shadow" data-testid={`creature-shiny-${creature.id}`}>
             <Sparkles className="h-3 w-3" />
           </span>
         )}
         {locked && (
-          <span className="absolute -bottom-1 -right-1 rounded-full border border-slate-700 bg-slate-900 p-1 text-slate-400">
+          <span title={isSealed(creature) ? "Sealed for team selection" : "Locked for team selection"} className="absolute -bottom-1 -right-1 rounded-full border border-slate-700 bg-slate-900 p-1 text-slate-400">
             {isSealed(creature) ? <Sparkles className="h-3 w-3 text-purple-400" /> : <Lock className="h-3 w-3" />}
           </span>
         )}
@@ -124,17 +122,12 @@ export const CreatureCard = memo(function CreatureCard({ creature, locked, slot,
       </div>
 
       <div className="flex w-full flex-col items-center gap-1">
-        <span
-          className={cn(
-            "w-full truncate text-center text-[11px] font-semibold leading-tight",
-            locked ? "text-slate-500" : "text-slate-100",
-          )}
-        >
+        <span className="w-full truncate text-center text-[11px] font-semibold leading-tight text-slate-100">
           {creature.displayName}
         </span>
         <div className="flex gap-1">
           {creature.types.map((t) => (
-            <TypeBadge key={t} type={t} className={locked ? "opacity-50 grayscale" : undefined} />
+            <TypeBadge key={t} type={t} />
           ))}
         </div>
       </div>

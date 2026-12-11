@@ -11,7 +11,7 @@ const POOL_TEXT = {
   unlocked: () => ", from your unlocked pool only",
   nextTier: (n) => `, including ${n === 1 ? "one evolution" : `${n} evolutions`} you haven't unlocked yet`,
   line: (n) => `, with up to ${n} fully evolved forms from lines you've started`,
-  all: () => ", from every species in Gen I–IV — fully evolved forms included",
+  all: () => ", from the entire Original roster — fully evolved forms included",
 };
 
 export const RivalLevelPicker = ({ level, onChange, teamCreatures, totalWins }) => {

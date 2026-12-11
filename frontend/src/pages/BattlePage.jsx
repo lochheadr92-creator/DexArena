@@ -24,7 +24,7 @@ function pickSeed() {
 }
 
 export default function BattlePage() {
-  const { creatures, unlockedIds, save, progress, movesetOverrides, creditResult, finishGauntletStage, catalog, applyEvolutionItem, daily, recordDailyResult, saveReplay, rosterId, roster, setRoster } = useGame();
+  const { creatures, unlockedIds, save, movesetOverrides, creditResult, finishGauntletStage, catalog, applyEvolutionItem, daily, recordDailyResult, saveReplay, rosterId, roster } = useGame();
   const navigate = useNavigate();
   const location = useLocation();
   const [params] = useSearchParams();
@@ -96,7 +96,7 @@ export default function BattlePage() {
 
   const startedRef = useRef(false);
   useEffect(() => {
-    if (startedRef.current || phase !== "loading" || stateRef.current || (progress.status !== "done" && progress.status !== "error")) return;
+    if (startedRef.current || phase !== "loading" || stateRef.current) return;
     let setup;
     if (mode === "replay") {
       try {
@@ -106,8 +106,9 @@ export default function BattlePage() {
         setPhase("error");
         return;
       }
-      if (setup.roster && setup.roster !== rosterId) {
-        setRoster(setup.roster);
+      if (setup.roster !== rosterId) {
+        setError("This replay uses a retired roster.");
+        setPhase("error");
         return;
       }
     } else if (mode === "gauntlet") {
@@ -117,10 +118,7 @@ export default function BattlePage() {
       }
       setup = { ...stageSetup(save.gauntlet.active), seed: pickSeed(), totalWins: save.totalWins };
     } else if (mode === "daily") {
-      if (!daily) {
-        if (progress.status === "error") navigate("/arena", { replace: true });
-        return;
-      }
+      if (!daily) return;
       setup = dailySetup(daily, save);
     } else {
       const override = window.__battleOverride || {};
@@ -130,14 +128,14 @@ export default function BattlePage() {
     }
     if (setup.playerIds.length !== 6 || [...setup.playerIds, ...(setup.npcIds || [])].some((id) => !creatures[id])) {
       if (mode === "replay") {
-        setError("This replay references creatures that are not in the Dex yet");
+        setError("This replay references creatures outside the Original roster.");
         setPhase("error");
       } else navigate("/", { replace: true });
       return;
     }
     startedRef.current = true;
     start(setup);
-  }, [phase, progress.status, save, creatures, start, navigate, mode, location.hash, daily, rosterId, setRoster]);
+  }, [phase, save, creatures, start, navigate, mode, location.hash, daily, rosterId]);
 
   const onSnapshot = useCallback((s) => {
     setSnap(s);

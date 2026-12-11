@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { useGame } from "@/context/GameContext";
 import { ensureMoves } from "@/game/moveData";
-import { buildMoveset, toBattleMove, isDamaging, STRUGGLE_ID } from "@/game/moves";
+import { buildMoveset, toBattleMove, isDamaging } from "@/game/moves";
 import { defenseMatchups, offenseStrengths, superEffectiveTargets } from "@/lib/matchups";
 import { TypeBadge } from "@/components/TypeBadge";
 
@@ -31,7 +31,7 @@ export const TypeMatchups = ({ creature }) => {
   useEffect(() => {
     let alive = true;
     setMoveCoverage(null);
-    const ids = [...creature.moves.map((m) => m.id), ...(override || []), STRUGGLE_ID];
+    const ids = [...creature.moves.map((m) => m.id), ...(override || [])];
     ensureMoves(ids).then((map) => {
       if (!alive) return;
       let set = override?.map((id) => map[id]).filter(Boolean).map(toBattleMove);

@@ -16,16 +16,22 @@ import {
 } from "@/components/ui/alert-dialog";
 
 export const SaveTransfer = () => {
-  const { save, importSave } = useGame();
+  const { creatures, save, importSave } = useGame();
   const fileRef = useRef(null);
   const [pending, setPending] = useState(null);
 
   const onExport = () => {
-    const blob = new Blob([JSON.stringify(save, null, 2)], { type: "application/json" });
+    const json = JSON.stringify(save, null, 2);
+    const filename = `arenadex-save-${new Date().toISOString().slice(0, 10)}.json`;
+    if (window.DexArenaDevice?.exportSave) {
+      window.DexArenaDevice.exportSave(filename, json);
+      return;
+    }
+    const blob = new Blob([json], { type: "application/json" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `arenadex-save-${new Date().toISOString().slice(0, 10)}.json`;
+    a.download = filename;
     a.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
     toast.success("Save exported", { description: a.download });
@@ -37,7 +43,7 @@ export const SaveTransfer = () => {
     if (!file) return;
     try {
       const parsed = JSON.parse(await file.text());
-      const error = validateSave(parsed);
+      const error = validateSave(parsed, creatures);
       if (error) {
         toast.error("Import failed", { description: error });
         return;

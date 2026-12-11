@@ -17,8 +17,8 @@ export const TeamTray = () => {
       className="fixed left-0 right-0 z-40 border-t border-slate-800 bg-slate-950/95 px-3 py-2 shadow-2xl backdrop-blur-xl"
       style={{ bottom: "calc(4rem + env(safe-area-inset-bottom))" }}
     >
-      <div className="mx-auto flex max-w-md items-center gap-2 md:max-w-2xl lg:max-w-4xl">
-        <div className="flex flex-1 items-center gap-1 sm:gap-1.5">
+      <div className="mx-auto flex max-w-md items-center gap-2 max-[430px]:flex-col md:max-w-2xl lg:max-w-4xl">
+        <div className="flex flex-1 items-center gap-1 max-[430px]:w-full max-[430px]:justify-between sm:gap-1.5">
           {Array.from({ length: TEAM_SIZE }, (_, i) => {
             const id = save.team[i];
             const c = id ? creatures[id] : null;
@@ -55,7 +55,7 @@ export const TeamTray = () => {
           })}
         </div>
 
-        <div className="flex shrink-0 flex-col items-end gap-1">
+        <div className="flex shrink-0 flex-col items-end gap-1 max-[430px]:w-full max-[430px]:flex-row max-[430px]:items-center max-[430px]:justify-between">
           <span data-testid={DEX.trayCount} className="font-mono text-[10px] uppercase tracking-widest text-slate-400">
             Team <span className={full ? "text-emerald-400" : "text-cyan-300"}>{save.team.length}</span>/{TEAM_SIZE}
           </span>

@@ -5,7 +5,7 @@ import { useGame } from "@/context/GameContext";
 import { titleCase } from "@/lib/format";
 import { typeColor } from "@/lib/types";
 import { ensureMoves } from "@/game/moveData";
-import { buildMoveset, toBattleMove, learnableMoveIds, STRUGGLE_ID } from "@/game/moves";
+import { buildMoveset, toBattleMove, learnableMoveIds } from "@/game/moves";
 
 const SHAPE_LABEL = { projectile: "PROJ", area: "AREA", melee: "MELEE", dash: "DASH", shield: "SHIELD", buff: "BUFF" };
 
@@ -20,7 +20,7 @@ export const MovesetEditor = ({ creature }) => {
     let alive = true;
     setMoveMap(null);
     setEditing(null);
-    const ids = [...creature.moves.map((m) => m.id), ...(override || []), STRUGGLE_ID];
+    const ids = [...creature.moves.map((m) => m.id), ...(override || [])];
     ensureMoves(ids).then((map) => alive && setMoveMap(map));
     return () => {
       alive = false;

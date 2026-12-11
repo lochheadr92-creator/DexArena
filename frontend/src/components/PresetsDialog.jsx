@@ -86,7 +86,7 @@ const PresetRow = ({ preset, index, onClose }) => {
             const bad = issues.includes(id);
             return (
               <span key={id} className={cn("relative flex h-9 w-9 items-center justify-center rounded-lg border", bad ? "border-rose-700/70 bg-rose-950/40" : "border-slate-800 bg-slate-900")} title={c ? `${c.displayName} · ${abilityName(c.abilities?.[preset.abilities[id] ?? 0]) || ""}` : `#${id}`}>
-                <SpriteImg src={c?.sprite} alt={c?.displayName || `#${id}`} className={cn("h-8 w-8", bad && "opacity-50 grayscale")} />
+                <SpriteImg src={c?.sprite} alt={c?.displayName || `#${id}`} className="h-8 w-8" />
               </span>
             );
           })}

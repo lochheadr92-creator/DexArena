@@ -1,6 +1,4 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
-import { MAX_ID } from "@/lib/pokeapi";
-import { clearCreatureCache, fetchCreatures, loadCachedCreatures, patchAbilities, needsAbilityPatch } from "@/lib/dex";
 import { clearSave, defaultSave, loadSave, normalizeSave, persistSave, validateSave, TEAM_SIZE } from "@/lib/save";
 import { computeStarterIds, isSealed } from "@/lib/unlocks";
 import { creditBattle, battleBonuses, sealKeys } from "@/lib/progression";
@@ -13,138 +11,21 @@ import { clampLevel } from "@/lib/rival";
 import { buildCatalog, applyEvolutionItem as applyItemToSave } from "@/lib/items";
 import { registerDex, installHarness } from "@/game/tests/harness";
 import { setAbilityDisplay } from "@/game/abilities";
-import { ROSTERS, loadRosterId, saveRosterId } from "@/lib/rosters";
+import { ORIGINAL_ROSTER } from "@/lib/rosters";
 import { loadOriginalCreatures, ORIGINAL_ABILITY_NAMES } from "@/content/original";
 
 const GameContext = createContext(null);
-const ALL_IDS = Array.from({ length: MAX_ID }, (_, i) => i + 1);
+setAbilityDisplay(ORIGINAL_ABILITY_NAMES);
 installHarness();
 
 export function GameProvider({ children }) {
-  const initialRoster = loadRosterId();
-  const [rosterId, setRosterId] = useState(initialRoster);
-  const saveKeyRef = useRef(ROSTERS[initialRoster].saveKey);
-  const [creatures, setCreatures] = useState({});
-  const [progress, setProgress] = useState({ status: "idle", failed: [], patch: null });
-  const [save, setSave] = useState(() => loadSave(ROSTERS[initialRoster].saveKey));
+  const [creatures] = useState(loadOriginalCreatures);
+  const [save, setSave] = useState(() => loadSave(ORIGINAL_ROSTER.saveKey));
   const [movesetOverrides, setMovesetOverrides] = useState({});
   const saveRef = useRef(save);
   saveRef.current = save;
-  const pendingRef = useRef({});
-  const flushTimer = useRef(null);
   const unlockedRef = useRef(new Set());
-
-  const persist = useCallback((s) => persistSave(s, saveKeyRef.current), []);
-
-  const flush = useCallback(() => {
-    flushTimer.current = null;
-    const batch = pendingRef.current;
-    pendingRef.current = {};
-    setCreatures((prev) => ({ ...prev, ...batch }));
-  }, []);
-
-  const queueCreature = useCallback(
-    (c) => {
-      pendingRef.current[c.id] = c;
-      if (!flushTimer.current) flushTimer.current = setTimeout(flush, 120);
-    },
-    [flush],
-  );
-
-  const sync = useCallback(
-    async (ids) => {
-      setProgress((p) => ({ ...p, status: "fetching", failed: [] }));
-      const failed = [];
-      await fetchCreatures(ids, { onCreature: queueCreature, onError: (id) => failed.push(id) });
-      flush();
-      setProgress((p) => ({ ...p, status: failed.length ? "error" : "done", failed }));
-    },
-    [queueCreature, flush],
-  );
-
-  const patch = useCallback(
-    async (stale) => {
-      if (!stale.length) return;
-      let done = 0;
-      setProgress((p) => ({ ...p, patch: { done, total: stale.length } }));
-      const tick = () => {
-        done++;
-        if (done % 10 === 0 || done === stale.length) setProgress((p) => ({ ...p, patch: { done, total: stale.length } }));
-      };
-      await patchAbilities(stale, {
-        onCreature: (c) => {
-          queueCreature(c);
-          tick();
-        },
-        onError: tick,
-      });
-      flush();
-      setProgress((p) => ({ ...p, patch: null }));
-    },
-    [queueCreature, flush],
-  );
-
-  // Load the active roster's creatures + save whenever the roster changes.
-  useEffect(() => {
-    let cancelled = false;
-    const roster = ROSTERS[rosterId];
-    saveKeyRef.current = roster.saveKey;
-    const loaded = loadSave(roster.saveKey);
-    saveRef.current = loaded;
-    setSave(loaded);
-    setMovesetOverrides({});
-    setAbilityDisplay(rosterId === "original" ? ORIGINAL_ABILITY_NAMES : {});
-    pendingRef.current = {};
-    setCreatures({});
-
-    if (rosterId === "original") {
-      setCreatures(loadOriginalCreatures());
-      setProgress({ status: "done", failed: [], patch: null });
-      return () => {
-        cancelled = true;
-      };
-    }
-
-    setProgress({ status: "cache", failed: [], patch: null });
-    (async () => {
-      const cached = await loadCachedCreatures();
-      if (cancelled) return;
-      const map = {};
-      cached.forEach((c) => {
-        map[c.id] = c;
-      });
-      setCreatures(map);
-      const missing = ALL_IDS.filter((id) => !map[id]);
-      if (missing.length) await sync(missing);
-      else setProgress((p) => ({ ...p, status: "done", failed: [] }));
-      patch(cached.filter(needsAbilityPatch));
-    })();
-    return () => {
-      cancelled = true;
-    };
-  }, [rosterId, sync, patch]);
-
-  const setRoster = useCallback(
-    (id) => {
-      if (!ROSTERS[id] || id === rosterId) return;
-      saveRosterId(id);
-      setRosterId(id);
-    },
-    [rosterId],
-  );
-
-  const retryFailed = useCallback(() => sync(progress.failed), [sync, progress.failed]);
-
-  const resyncDex = useCallback(async () => {
-    if (rosterId === "original") {
-      setCreatures(loadOriginalCreatures());
-      setProgress({ status: "done", failed: [], patch: null });
-      return;
-    }
-    await clearCreatureCache();
-    setCreatures({});
-    await sync(ALL_IDS);
-  }, [sync, rosterId]);
+  const persist = useCallback((s) => persistSave(s, ORIGINAL_ROSTER.saveKey), []);
 
   const updateSave = useCallback((fn) => {
     setSave((prev) => persist(fn(prev)));
@@ -198,7 +79,7 @@ export function GameProvider({ children }) {
   const setDexSort = useCallback((mode) => updateSave((prev) => ({ ...prev, dexSort: mode === "numeric" ? "numeric" : "variety" })), [updateSave]);
   const setAbility = useCallback((creatureId, slot) => updateSave((prev) => ({ ...prev, abilities: { ...prev.abilities, [creatureId]: slot === 1 ? 1 : 0 } })), [updateSave]);
   const resetSave = useCallback(() => {
-    clearSave(saveKeyRef.current);
+    clearSave(ORIGINAL_ROSTER.saveKey);
     const fresh = persist(defaultSave());
     saveRef.current = fresh;
     setSave(fresh);
@@ -208,13 +89,13 @@ export function GameProvider({ children }) {
   creaturesRef.current = creatures;
 
   const importSave = useCallback((obj) => {
-    const error = validateSave(obj);
+    const error = validateSave(obj, creatures);
     if (error) return error;
     const next = persist(normalizeSave(obj));
     saveRef.current = next;
     setSave(next);
     return null;
-  }, [persist]);
+  }, [persist, creatures]);
 
   const catalog = useMemo(() => buildCatalog(creatures), [creatures]);
   const catalogRef = useRef(catalog);
@@ -274,12 +155,10 @@ export function GameProvider({ children }) {
   const [daily, setDaily] = useState(null);
   const dailyRef = useRef(null);
   dailyRef.current = daily;
-  const dexComplete = progress.status === "done" && !progress.patch;
   useEffect(() => {
-    if (!dexComplete) return undefined;
     let cancelled = false;
     const build = () =>
-      buildDaily(creaturesRef.current)
+      buildDaily(creatures)
         .then((d) => {
           if (!cancelled) setDaily(d);
         })
@@ -292,7 +171,7 @@ export function GameProvider({ children }) {
       cancelled = true;
       clearInterval(id);
     };
-  }, [dexComplete, rosterId]);
+  }, [creatures]);
 
   const recordDailyResult = useCallback((state) => {
     const key = dailyRef.current?.key || dailyKey();
@@ -342,17 +221,14 @@ export function GameProvider({ children }) {
     [updateSave, persist],
   );
 
-  const roster = ROSTERS[rosterId];
   const value = useMemo(
     () => ({
       creatures,
       list,
       loaded: list.length,
-      total: roster.total,
-      rosterId,
-      roster,
-      setRoster,
-      progress,
+      total: list.length,
+      rosterId: ORIGINAL_ROSTER.id,
+      roster: ORIGINAL_ROSTER,
       save,
       starterIds,
       unlockedIds,
@@ -365,8 +241,6 @@ export function GameProvider({ children }) {
       dexSort: save.dexSort === "numeric" ? "numeric" : "variety",
       setAbility,
       resetSave,
-      retryFailed,
-      resyncDex,
       movesetOverrides,
       setMovesetOverride,
       importSave,
@@ -383,7 +257,7 @@ export function GameProvider({ children }) {
       saveReplay,
       replays,
     }),
-    [creatures, list, roster, rosterId, setRoster, progress, save, starterIds, unlockedIds, toggleTeam, clearTeam, setTerrain, setRivalLevel, setShinyRate, setDexSort, setAbility, resetSave, retryFailed, resyncDex, movesetOverrides, setMovesetOverride, importSave, creditResult, catalog, applyEvolutionItem, spendSealKey, startGauntlet, finishGauntletStage, abandonGauntlet, daily, recordDailyResult, presets, saveReplay, replays],
+    [creatures, list, save, starterIds, unlockedIds, toggleTeam, clearTeam, setTerrain, setRivalLevel, setShinyRate, setDexSort, setAbility, resetSave, movesetOverrides, setMovesetOverride, importSave, creditResult, catalog, applyEvolutionItem, spendSealKey, startGauntlet, finishGauntletStage, abandonGauntlet, daily, recordDailyResult, presets, saveReplay, replays],
   );
 
   return <GameContext.Provider value={value}>{children}</GameContext.Provider>;

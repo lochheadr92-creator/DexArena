@@ -1,11 +1,10 @@
-import { Trophy, Swords, Unlock, Sparkles, Database, RotateCcw, Trash2, KeyRound, Flag } from "lucide-react";
+import { Trophy, Swords, Unlock, Sparkles, Trash2, KeyRound, Flag } from "lucide-react";
 import { toast } from "sonner";
 import { useGame } from "@/context/GameContext";
 import { formatDate } from "@/lib/format";
 import { terrainById } from "@/lib/terrains";
 import { isSealed } from "@/lib/unlocks";
 import { sealKeys } from "@/lib/progression";
-import { MAX_ID } from "@/lib/pokeapi";
 import { DEX } from "@/constants/testIds/dex";
 import { SpriteImg } from "@/components/SpriteImg";
 import { SaveTransfer } from "@/components/SaveTransfer";
@@ -38,7 +37,7 @@ const Stat = ({ icon: Icon, label, value, accent, testId }) => (
 );
 
 export default function SavePage() {
-  const { creatures, list, loaded, save, unlockedIds, resetSave, resyncDex, progress } = useGame();
+  const { creatures, list, total, save, unlockedIds, resetSave } = useGame();
   const sealed = list.filter(isSealed).length;
   const keys = sealKeys(save, creatures);
   const terrain = terrainById(save.terrain);
@@ -46,11 +45,6 @@ export default function SavePage() {
   const onReset = () => {
     resetSave();
     toast.success("Save file reset", { description: "Back to the starter roster." });
-  };
-
-  const onResync = () => {
-    toast.info("Re-syncing Dex", { description: "Clearing the 30-day cache and refetching from PokéAPI." });
-    resyncDex();
   };
 
   return (
@@ -66,7 +60,7 @@ export default function SavePage() {
       <div className="grid grid-cols-2 gap-2.5">
         <Stat icon={Trophy} label="Arena wins" value={save.totalWins} accent="#10B981" testId={DEX.saveWins} />
         <Stat icon={Swords} label="Battles" value={save.totalBattles} accent="#3B82F6" testId={DEX.saveBattles} />
-        <Stat icon={Unlock} label="Unlocked" value={`${unlockedIds.size} / ${MAX_ID}`} accent="#06B6D4" testId={DEX.saveUnlocked} />
+        <Stat icon={Unlock} label="Unlocked" value={`${unlockedIds.size} / ${total}`} accent="#06B6D4" testId={DEX.saveUnlocked} />
         <Stat icon={Sparkles} label="Sealed legends" value={sealed} accent="#A855F7" testId={DEX.saveSealed} />
         <Stat icon={KeyRound} label="Seal keys" value={`${keys.available} · next in ${keys.nextIn}`} accent="#C084FC" testId="save-seal-keys" />
         <Stat icon={Flag} label={`Gauntlet · ${save.gauntlet.clears} clear${save.gauntlet.clears === 1 ? "" : "s"}`} value={`best ${save.gauntlet.bestStage}/6`} accent="#F59E0B" testId="save-gauntlet" />
@@ -100,27 +94,9 @@ export default function SavePage() {
         </div>
       </section>
 
-      <section className="rounded-xl border border-slate-800 bg-slate-900/70 p-4">
-        <div className="flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-widest text-slate-500">
-          <Database className="h-3.5 w-3.5 text-cyan-400" /> Dex cache
-        </div>
-        <p className="mt-2 text-sm text-slate-300">
-          <span className="font-bold text-slate-50">{loaded}</span> of {MAX_ID} entries cached in IndexedDB · refreshes every 30 days
-        </p>
-        <button
-          type="button"
-          data-testid={DEX.resyncDex}
-          disabled={progress.status === "fetching" || progress.status === "cache"}
-          onClick={onResync}
-          className="mt-3 flex items-center gap-1.5 rounded-lg border border-slate-700 px-3 py-2 font-mono text-[10px] uppercase tracking-wider text-slate-200 transition-colors hover:border-cyan-500 hover:text-cyan-200 disabled:opacity-40"
-        >
-          <RotateCcw className="h-3.5 w-3.5" /> Re-sync from PokéAPI
-        </button>
-      </section>
-
       <section className="rounded-xl border border-rose-900/50 bg-rose-950/20 p-4">
         <h3 className="font-mono text-[10px] uppercase tracking-widest text-rose-300">Danger zone</h3>
-        <p className="mt-1 text-xs text-slate-400">Wipes wins, unlocks and your team. The Dex cache is kept.</p>
+        <p className="mt-1 text-xs text-slate-400">Wipes wins, unlocks and your team.</p>
         <AlertDialog>
           <AlertDialogTrigger asChild>
             <button

@@ -1,0 +1,8 @@
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/arena_background" />
+    <foreground>
+        <inset android:inset="15%">
+            <bitmap android:src="@drawable/mossplod" android:gravity="fill" android:filter="true" />
+        </inset>
+    </foreground>
+</adaptive-icon>

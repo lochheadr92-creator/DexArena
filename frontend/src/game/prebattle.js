@@ -1,7 +1,7 @@
 import { archetypes as archetypeConfig, difficulty as difficultyConfig, engine } from "@/game/config";
 import { makeRng } from "@/game/rng";
 import { ensureMoves } from "@/game/moveData";
-import { buildMoveset, toBattleMove, STRUGGLE_ID } from "@/game/moves";
+import { buildMoveset, toBattleMove } from "@/game/moves";
 import { generateNpcTeam } from "@/game/teamgen";
 import { createBattle, difficultyParams, playerParams } from "@/game/state";
 import { ensureSprite, spriteReport } from "@/game/render/sprites";
@@ -16,7 +16,7 @@ export const mappingLines = (creature, moves) =>
 export async function buildMovesets(creatures, overrides = {}, log = []) {
   const learnIds = creatures.flatMap((c) => c.moves.map((m) => m.id));
   const overrideIds = Object.values(overrides).flat();
-  let moveMap = await ensureMoves([...learnIds, ...overrideIds, STRUGGLE_ID]);
+  let moveMap = await ensureMoves([...learnIds, ...overrideIds]);
   const needsTm = creatures.filter((c) => !overrides[c.id] && c.moves.filter((m) => moveMap[m.id] && moveMap[m.id].damageClass !== "status" && moveMap[m.id].power > 0).length < 4);
   if (needsTm.length) {
     const tmIds = needsTm.flatMap((c) => (c.tmMoves || []).map((m) => m.id));
@@ -31,7 +31,7 @@ export async function buildMovesets(creatures, overrides = {}, log = []) {
   });
 }
 
-export async function prepareBattle({ creatures, unlockedIds, playerIds, terrainId, seed, movesetOverrides = {}, npcMovesetOverrides = {}, autoPick = false, archetypeId = null, npcIds = null, slot = null, rivalLevel = null, totalWins = 0, initialHp = null, replayInputs = null, playerHasLegendary = false, trace = false, onProgress = () => {}, decodeSprites = true, abilityPicks = {}, playerAbilityIds = null, npcAbilityIds = null, abilitiesEnabled = true, initialWeather, roster = "pokemon", contentVersion = null, shinySeed = null, shinyRate = 0 }) {
+export async function prepareBattle({ creatures, unlockedIds, playerIds, terrainId, seed, movesetOverrides = {}, npcMovesetOverrides = {}, autoPick = false, archetypeId = null, npcIds = null, slot = null, rivalLevel = null, totalWins = 0, initialHp = null, replayInputs = null, playerHasLegendary = false, trace = false, onProgress = () => {}, decodeSprites = true, abilityPicks = {}, playerAbilityIds = null, npcAbilityIds = null, abilitiesEnabled = true, initialWeather, roster = "original", contentVersion = null, shinySeed = null, shinyRate = 0 }) {
   const log = [];
   const rng = makeRng((seed ^ 0x9e3779b9) >>> 0);
   const archetype = archetypeConfig.archetypes[archetypeId || rng.pick(archetypeConfig.quickBattlePool)];
@@ -42,7 +42,7 @@ export async function prepareBattle({ creatures, unlockedIds, playerIds, terrain
   const weather = initialWeather === undefined ? legendWeather(terrainId, plan.level) : initialWeather && WEATHER[initialWeather] ? initialWeather : null;
   if (weather) log.push(`Weather: ${terrainId} starts in ${WEATHER[weather].name} (Legend rival)`);
 
-  onProgress("Fetching move data");
+  onProgress("Loading moves");
   const playerMovesets = await buildMovesets(playerCreatures, movesetOverrides, log);
   const npcMovesets = await buildMovesets(npcCreatures, npcMovesetOverrides, log);
   const mapping = [...playerCreatures.flatMap((c, i) => mappingLines(c, playerMovesets[i])), ...npcCreatures.flatMap((c, i) => mappingLines(c, npcMovesets[i]))];

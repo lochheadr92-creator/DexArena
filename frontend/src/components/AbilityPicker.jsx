@@ -8,14 +8,7 @@ const GROUP_LABEL = { entry: "On entry", pinch: "Pinch", offense: "Offense", def
 export const AbilityPicker = ({ creature }) => {
   const { save, setAbility } = useGame();
   const list = creature.abilities;
-  if (!list) {
-    return (
-      <p className="rounded-lg border border-dashed border-slate-800 px-3 py-2 font-mono text-[10px] uppercase tracking-wider text-slate-500" data-testid="ability-syncing">
-        Ability data is syncing from PokéAPI…
-      </p>
-    );
-  }
-  if (!list.length) return <p className="text-xs text-slate-500" data-testid="ability-none">No ability recorded for this species.</p>;
+  if (!list?.length) return <p className="text-xs text-slate-500" data-testid="ability-none">No ability recorded for this species.</p>;
   const chosen = chosenSlot(creature, save.abilities);
   return (
     <div className="space-y-1.5" data-testid="ability-section" data-chosen={list[chosen]}>

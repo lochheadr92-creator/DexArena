@@ -1,0 +1,9 @@
+<resources>
+    <color name="arena_background">#090D16</color>
+    <style name="DexArena" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/arena_background</item>
+        <item name="android:statusBarColor">@color/arena_background</item>
+        <item name="android:navigationBarColor">@color/arena_background</item>
+        <item name="android:colorAccent">#22D3EE</item>
+    </style>
+</resources>

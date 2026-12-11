@@ -1,10 +1,7 @@
 import { NavLink, Outlet } from "react-router-dom";
-import { Grid3x3, Swords, Save, Check, Loader2, Flag } from "lucide-react";
+import { Grid3x3, Swords, Save, Flag } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { useGame } from "@/context/GameContext";
 import { DEX } from "@/constants/testIds/dex";
-import { LoadingBar } from "@/components/LoadingBar";
-import { RosterToggle } from "@/components/RosterToggle";
 
 const TABS = [
   { to: "/", label: "Roster", icon: Grid3x3, testId: DEX.tabRoster },
@@ -12,24 +9,6 @@ const TABS = [
   { to: "/gauntlet", label: "Gauntlet", icon: Flag, testId: DEX.tabGauntlet },
   { to: "/save", label: "Save", icon: Save, testId: DEX.tabSave },
 ];
-
-const SyncChip = () => {
-  const { loaded, total, progress } = useGame();
-  const done = progress.status === "done";
-  return (
-    <span
-      data-testid={DEX.syncStatus}
-      data-status={progress.status}
-      className={cn(
-        "flex items-center gap-1.5 rounded-full border px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider",
-        done ? "border-emerald-800/60 bg-emerald-950/40 text-emerald-300" : "border-slate-800 bg-slate-900 text-slate-400",
-      )}
-    >
-      {done ? <Check className="h-3 w-3" /> : <Loader2 className="h-3 w-3 animate-spin" />}
-      {done ? "Dex synced" : `${loaded}/${total}`}
-    </span>
-  );
-};
 
 export const AppShell = () => (
   <div className="min-h-screen bg-background text-foreground">
@@ -41,15 +20,10 @@ export const AppShell = () => (
           </span>
           <div className="leading-none">
             <h1 className="font-display text-lg font-bold uppercase tracking-[0.18em] text-slate-50">Arena Dex</h1>
-            <p className="font-accent text-[6px] tracking-widest text-cyan-400">GEN I–IV · 1V1 AUTO-BATTLER</p>
+            <p className="font-accent text-[6px] tracking-widest text-cyan-400">ORIGINAL CREATURES · 1V1 AUTO-BATTLER</p>
           </div>
         </div>
-        <SyncChip />
       </div>
-      <div className="mx-auto flex max-w-md items-center justify-center px-4 pb-2 md:max-w-2xl lg:max-w-4xl">
-        <RosterToggle />
-      </div>
-      <LoadingBar />
     </header>
 
     <main className="mx-auto max-w-md px-3 pt-4 md:max-w-2xl lg:max-w-4xl">

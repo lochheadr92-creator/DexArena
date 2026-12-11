@@ -31,11 +31,12 @@ export const renameReplay = (save, id, name) => ({ ...save, replays: save.replay
 
 export const deleteReplay = (save, id) => ({ ...save, replays: save.replays.filter((r) => r.id !== id) });
 
-export function parseReplayLink(text) {
+export function parseReplayLink(text, rosterId) {
   const s = String(text ?? "").trim();
   const code = s.includes("#") ? s.slice(s.lastIndexOf("#") + 1) : s;
   if (!code) throw new Error("Paste a replay link first");
   const setup = decodeReplay(code);
+  if (rosterId && setup.roster !== rosterId) throw new Error("This replay uses a retired roster.");
   return { code, meta: { winner: null, seconds: null, terrainId: setup.terrainId, archetypeId: setup.archetypeId, slot: setup.slot, mode: "import", playerIds: setup.playerIds, npcIds: setup.npcIds, standing: null, rivalStanding: null } };
 }
 

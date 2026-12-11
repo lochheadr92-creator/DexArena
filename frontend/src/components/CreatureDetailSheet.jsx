@@ -4,7 +4,7 @@ import { Lock, Minus, Plus, Sparkles, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useGame } from "@/context/GameContext";
 import { typeColor } from "@/lib/types";
-import { dexNo, displayNo, GEN_LABELS, titleCase } from "@/lib/format";
+import { dexNo, displayNo, titleCase } from "@/lib/format";
 import { isSealed } from "@/lib/unlocks";
 import { isShiny } from "@/lib/shiny";
 import { DEX } from "@/constants/testIds/dex";
@@ -101,7 +101,7 @@ export const CreatureDetailSheet = ({ creatureId, onClose, onPick, onToggleTeam 
             <div className="relative p-5 pb-6 sm:p-6">
               <div className="flex items-start gap-4">
                 <div className="relative flex h-28 w-28 shrink-0 items-center justify-center rounded-2xl border border-slate-800 bg-slate-950/60">
-                  <SpriteImg src={creature.artwork} alt={creature.displayName} locked={locked} pixelated={false} shiny={shiny} className="h-24 w-24" />
+                  <SpriteImg src={creature.artwork} alt={creature.displayName} pixelated={false} shiny={shiny} className="h-24 w-24" />
                   {locked && (
                     <span className="absolute -bottom-2 left-1/2 flex -translate-x-1/2 items-center gap-1 rounded-full border border-slate-700 bg-slate-900 px-2 py-0.5 font-mono text-[9px] uppercase tracking-wider text-slate-300">
                       {isSealed(creature) ? <Sparkles className="h-3 w-3 text-purple-400" /> : <Lock className="h-3 w-3" />}
@@ -112,9 +112,6 @@ export const CreatureDetailSheet = ({ creatureId, onClose, onPick, onToggleTeam 
                 <div className="min-w-0 flex-1 pt-1">
                   <div className="flex items-center gap-2">
                     <span className="font-accent text-[9px] text-slate-500">{dexNo(displayNo(creature, dexSort))}</span>
-                    <span className="rounded border border-slate-800 px-1.5 py-0.5 font-mono text-[9px] uppercase tracking-wider text-slate-400">
-                      Gen {GEN_LABELS[creature.generation]}
-                    </span>
                     {shiny && (
                       <span className="inline-flex items-center gap-1 rounded border border-amber-500/40 bg-amber-500/10 px-1.5 py-0.5 font-mono text-[9px] uppercase tracking-wider text-amber-300" data-testid="creature-detail-shiny">
                         <Sparkles className="h-3 w-3" /> Shiny
@@ -141,7 +138,7 @@ export const CreatureDetailSheet = ({ creatureId, onClose, onPick, onToggleTeam 
               <SpeciesRecord save={save} id={creature.id} />
 
               <section className="mt-5">
-                <h3 className="mb-2 font-mono text-[10px] uppercase tracking-widest text-slate-500">Ability · Gen IV</h3>
+                <h3 className="mb-2 font-mono text-[10px] uppercase tracking-widest text-slate-500">Ability</h3>
                 <AbilityPicker creature={creature} />
               </section>
 

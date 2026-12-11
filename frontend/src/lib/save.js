@@ -30,10 +30,19 @@ export function defaultSave() {
   };
 }
 
-export function validateSave(obj) {
+export function validateSave(obj, creatures) {
   if (!obj || typeof obj !== "object") return "Not a save file";
   if (obj.version !== SAVE_VERSION) return `Unsupported save version (${obj.version ?? "none"})`;
   if (!Array.isArray(obj.team) || !Array.isArray(obj.unlocked) || typeof obj.totalWins !== "number" || typeof obj.totalBattles !== "number" || typeof obj.speciesWins !== "object") return "Malformed save file";
+  if (creatures) {
+    const ids = [
+      ...obj.team, ...obj.unlocked,
+      ...Object.keys(obj.speciesWins || {}), ...Object.keys(obj.abilities || {}),
+      ...(Array.isArray(obj.gauntlet?.active?.team) ? obj.gauntlet.active.team : []),
+      ...(Array.isArray(obj.presets) ? obj.presets.flatMap((p) => Array.isArray(p?.team) ? p.team : []) : []),
+    ];
+    if (ids.some((id) => !Object.hasOwn(creatures, id))) return "This save contains species outside the Original roster.";
+  }
   return null;
 }
 

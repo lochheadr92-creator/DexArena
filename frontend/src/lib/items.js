@@ -2,7 +2,6 @@ import { items as ITEMS } from "@/game/config";
 import { makeRng } from "@/game/rng";
 import { isSealed } from "@/lib/unlocks";
 
-export const ITEM_SPRITE_BASE = "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items";
 export const ITEM_CATEGORIES = ITEMS.categories;
 const CUSTOM = ITEMS.custom;
 const customByTarget = Object.fromEntries(Object.entries(CUSTOM).map(([id, c]) => [c.to, id]));
@@ -23,7 +22,7 @@ export function itemInfo(id) {
   const custom = CUSTOM[id];
   return custom
     ? { id, name: custom.name, source: "custom", sprite: null, icon: custom.icon, type: custom.type, rare: isRareItem(id), category: "evolution" }
-    : { id, name: prettyName(id), source: "pokeapi", sprite: `${ITEM_SPRITE_BASE}/${id}.png`, icon: null, type: null, rare: isRareItem(id), category: "evolution" };
+    : { id, name: prettyName(id), source: "evolution", sprite: null, icon: null, type: null, rare: isRareItem(id), category: "evolution" };
 }
 
 export function buildCatalog(creatures) {
