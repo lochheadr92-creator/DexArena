@@ -1,6 +1,7 @@
 import { API_BASE, fetchJson } from "@/lib/pokeapi";
 import { idbGet, idbPut, STORE_MOVES } from "@/lib/idb";
 import { CACHE_TTL_MS } from "@/lib/dex";
+import { originalMoves, isOriginalMoveId } from "@/content/originals";
 
 const memory = new Map();
 const inflight = new Map();
@@ -25,6 +26,12 @@ export function normalizeMove(raw) {
 }
 
 async function loadOne(id) {
+  if (isOriginalMoveId(id)) {
+    const move = originalMoves[id];
+    if (!move) throw new Error(`Unknown original move ${id}`);
+    memory.set(id, move);
+    return move;
+  }
   if (memory.has(id)) return memory.get(id);
   if (inflight.has(id)) return inflight.get(id);
   const p = (async () => {

@@ -137,7 +137,13 @@ let webpackConfig = {
   },
   jest: {
     configure: {
-      moduleNameMapper: { "^@/(.*)$": "<rootDir>/src/$1" },
+      moduleNameMapper: {
+        "^@/(.*)$": "<rootDir>/src/$1",
+        // CRA's Jest resolver predates package subpath exports. Resolve this
+        // installed Router CommonJS export; production uses webpack normally.
+        "^react-router/dom$": "<rootDir>/node_modules/react-router/dist/development/dom-export.js",
+        "^@radix-ui/primitive/is-development$": "<rootDir>/node_modules/cmdk/node_modules/@radix-ui/primitive/dist/internal/is-development.true.js",
+      },
     },
   },
 };

@@ -64,7 +64,13 @@
   "scripts": {
     "start": "craco start",
     "build": "craco build",
-    "test": "craco test"
+    "test": "craco test",
+    "design:originals": "node scripts/build-original-plan.cjs && node scripts/verify-original-roster.cjs --plan --write-report",
+    "verify:original-plan": "node scripts/verify-original-roster.cjs --plan",
+    "verify:original-roster": "node scripts/verify-original-roster.cjs",
+    "verify:legacy-baseline": "node scripts/legacy-baseline.cjs",
+    "sample:original-battles": "node scripts/sample-original-battles.cjs",
+    "verify:original-batch": "node scripts/assets/verify-batch.cjs"
   },
   "browserslist": {
     "production": [

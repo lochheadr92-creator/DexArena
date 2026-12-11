@@ -1,4 +1,4 @@
-import { NavLink, Outlet } from "react-router-dom";
+import { Link, NavLink, Outlet } from "react-router-dom";
 import { Grid3x3, Swords, Save, Check, Loader2, Flag } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useGame } from "@/context/GameContext";
@@ -49,6 +49,7 @@ export const AppShell = () => (
     </header>
 
     <main className="mx-auto max-w-md px-3 pt-4 md:max-w-2xl lg:max-w-4xl">
+      <Link to="/designs" className="mb-4 flex min-h-12 items-center justify-between rounded-lg border border-lime-900/70 bg-lime-950/30 px-3 py-2 text-sm text-lime-200"><span>Original Creatures</span><span className="text-xs text-lime-300/80">Explore the designs →</span></Link>
       <Outlet />
     </main>
 

@@ -1,0 +1,212 @@
+Text extraction only; review verdicts belong to the source author, not this capture.
+Source: C:\Users\RJLoc\OneDrive\Pictures\Dex Arena\DexArena Original Creatures.pdf
+
+PAGE 1
+DEXARENA · ORIGINAL ROSTER TEST
+Six original creatures, batch 1
+One three-stage line and three singles, drawn as flat vector art to test whether hand-made SVG can replace the PokeAPI  
+sprites. Each name was checked against all 1,025 Pokémon species names, then searched on the web. Mossling was dropped  
+because Final Fantasy XIV already uses it.
+Stage 1 of 3
+Mossplod WATER
+BASED ON: TARDIGRADE
+A slow, moss-flecked water bear. When its pond  
+dries up it curls into a husk and waits for rain.
+Steers clear of:  pig-like Pokémon. The first draft's pink round  
+mouth read as a snout, so the mouth became a dark tube  
+with stylets.
+Nearest Pokémon name: Morpeko (0.75). Web: no game use  
+found.
+Stage 2 of 3
+Mosshull WATER
+BASED ON: TARDIGRADE
+Its skin hardens into arched plates as it grows. Moss  
+roots in the seams and feeds it in shallow water.
+Steers clear of:  shelled turtles. The plates sit in rows along a  
+segmented, six-legged body, never as one dome.
+Nearest Pokémon name: Morelull (0.75). Web: no hits.
+Stage 3 of 3
+Bathyward WATER STEEL
+BASED ON: TARDIGRADE, DIVING BELL
+A walking diving bell. Riveted hull plates, a brass  
+porthole around its mouth and a vent cowl for  
+breathing at depth.
+Steers clear of:  Empoleon, the only Water/Steel line in the  
+Gen I to IV roster, which is a penguin.
+Nearest Pokémon name: Baltoy (0.76). Web: no hits.
+Single stage
+Fernokka GRASS DARK
+BASED ON: OKAPI
+A shy understory grazer. The fern-frond stripes on its  
+legs break up its outline in deep shade.
+Steers clear of:  Deerling and Sawsbuck. Plain velvet  
+ossicones, no seasonal plants on the head.
+Nearest Pokémon name: Fearow (0.78). Web: no hits.
+Single stage
+Musquawk POISON FLYING
+BASED ON: HOATZIN
+Ferments leaves in a glowing crop and burps toxic  
+spores. Its chicks climb branches with claws on their  
+wings.
+Steers clear of:  the Pidgey line's tan, plumed birds. Plum  
+body, spiked crest, bare blue face.
+Nearest Pokémon name: Musharna (0.77). Web: no hits.
+Single stage
+Rapparition GHOST BUG
+BASED ON: AYE-AYE
+Taps hollow logs with one long finger, then lures the  
+grubs out with lantern wisps.
+Steers clear of:  mouse-ear silhouettes. Round ears on top of  
+the head read as a cartoon mouse, so they now sweep  
+sideways.
+Nearest Pokémon name: Drapion (0.80, watch level). Web: no hits.
+At battle size (48 px, the game's sprite scale)
+Mossplod Mosshull Bathyward Fernokka Musquawk Rapparition
+
+PAGE 2
+DEXARENA · GENERATED ART REVIEW
+Batch 1, generated art
+Your image generator results, cut out to transparent game sprites. Three are ready to use. Three need one more generation  
+pass, mostly for problems my prompts caused.
+Back
+Mossplod USE AS IS
+Matches the brief. The tube mouth and six legs read at  
+48 px, and the back view works.
+Watch:  a teal body with a green mass on its back is  
+Bulbasaur's colour code. The tardigrade shape carries it. Low  
+risk.
+Optional:  break the big top moss mound into small tufts in the  
+seams.
+Back
+Mosshull USE AS IS
+Clear growth from Mossplod. The plates and rivets set  
+up Bathyward, and the back view works.
+Watch:  same colour-code note as Mossplod, weaker here  
+because the plates break up the back.
+Back
+Bathyward USE AS IS
+The strongest of the set. The porthole mouth, vent pipe  
+and steel boots all read at 48 px, and the back view  
+works.
+Watch:  nothing close in the Pokémon roster that I know of.
+Back failed
+Fernokka FIX, THEN USE
+The fern stripes are the best idea in the batch. The front  
+is usable.
+Problems:  the back view came out as a mirrored side view  
+with the face showing. The slim, realistic legs clash with the  
+chunky set and thin to sticks at 48 px. The fawn build sits  
+near Deerling.
+Fix:  regenerate front and back with a stockier, shorter-legged  
+body.
+Back failed
+Musquawk FIX, THEN USE
+The strongest silhouette in the set. The crest and  
+glowing crop read at any size.
+Problems:  the branch is part of the drawing, and creatures  
+walk around the arena, so it would carry a branch  
+everywhere. My prompt asked for it. The back view came out  
+mirrored. The red and yellow crest echoes Pidgeot's plume  
+colours, low risk.
+Fix:  regenerate standing on the ground with no branch.  
+Optional: a mustard crest with plum tips.
+Back
+Rapparition FIX, THEN USE
+Front and back are both strong. The long finger, smoke  
+tail and grubs give it a clear identity.
+Problems:  the log is part of the drawing, the same arena  
+problem. My prompt asked for it. Huge sideways ears with  
+big eyes sit near the Gremlins silhouette, low to medium risk.
+Fix:  regenerate on the ground with the finger raised mid-tap  
+and no log.
+At battle size, 48 px, front and back on two terrains
+Mossplod Mosshull Bathyward Fernokka Musquawk Rapparition
+Mossplod Mosshull Bathyward Fernokka Musquawk Rapparition
+
+PAGE 3
+DEXARENA · ANIMATED SPRITES
+Animated pixel pass
+Your animated GIFs, cut out to transparent 64 px sprites and decoded with gifuct-js 2.1.2, the same GIF decoder DexArena  
+already uses for its battle sprites. Each sprite has 12 frames at 110 ms per frame.
+Rapparition USE
+The log is gone and the finger tap reads clearly. The  
+grubs drift on their own.
+Watch:  the game plays one loop the whole time, so it taps  
+nonstop. That works as an idle. Front view only.
+Musquawk NEEDS AN IDLE
+The branch is gone, and the flap and hop look good.
+Problem:  it takes off and lands every 1.3 s. Looped  
+nonstop, it would hop even while standing still. Keep this  
+as an attack animation and generate a planted idle loop.
+Fernokka, slim idle REPLACE
+The right kind of loop for the game: blink, ear flick,  
+tongue, feet planted.
+Problem:  still the slim build, so the legs thin to sticks at 48  
+px.
+Fernokka, stocky  
+trot
+USE FOR  
+NOW
+The stockier build fixes the legs. A trot with a small  
+leap that loops cleanly.
+Watch:  the trot plays even when it stands still. Units move  
+for most of a battle, so this is less wrong than a hop. Best  
+result: this build with an idle loop.
+Tardigrade line, split from the evolution clip
+Each stage is now its own creature with a 3-frame idle: hold, shift, blink. Base stats are a first draft for balancing, sized like a standard  
+three-stage line.
+Stage 1 of 3
+Mossplod WATER
+MOSS BEAR CREATURE · 0.3 M · 6 KG
+Lives in damp moss at the edge of puddles. When its  
+puddle dries up, it pulls in its legs and turns into a dry  
+husk that can wait years for rain.
+HP 60
+Attack 42
+Defense 68
+Sp. Atk 45
+Sp. Def 60
+Speed 25
+Total 300
+Ability, Husk Curl:  from full HP, it survives a knockout hit with  
+1 HP. Runs on the game's existing survive-at-1-HP rule.
+Evolves:  unlocks Mosshull after 3 wins.
+Art note: the ringed mouth belongs to Bathyward. A plain tube  
+mouth keeps the evolution readable.
+Stage 2 of 3
+Mosshull WATER
+PLATED CREATURE · 0.9 M · 48 KG
+Its skin hardens into arched plates as it grows. Moss  
+roots in the seams and feeds it in shallow water, so it  
+rarely needs to hunt.
+HP 78
+Attack 60
+Defense 95
+Sp. Atk 60
+Sp. Def 82
+Speed 33
+Total 408
+Ability, Husk Curl:  from full HP, it survives a knockout hit with  
+1 HP. Runs on the game's existing survive-at-1-HP rule.
+Evolves:  from Mossplod. Unlocks Bathyward after 5 wins.
+Stage 3 of 3
+Bathyward WATER STEEL
+DIVING BELL CREATURE · 1.8 M · 310 KG
+Walks the floors of deep lakes where no light reaches. It  
+breathes through the vent on its back and seals its  
+porthole mouth when threatened.
+HP 95
+Attack 85
+Defense 130
+Sp. Atk 80
+Sp. Def 100
+Speed 35
+Total 525
+Ability, Pressure Hull:  takes 25% less damage from super-
+effective hits. Runs on the game's existing damage-reduction  
+rule.
+Evolves:  from Mosshull. Final stage.
+Art note: the source clip cuts off the top of the vent pipe.
+At battle size, 48 px, drawn without smoothing like the game draws it
+Rapparition Musquawk Fernokka, slim Fernokka, stocky Mossplod Mosshull Bathyward
+Rapparition Musquawk Fernokka, slim Fernokka, stocky Mossplod Mosshull Bathyward

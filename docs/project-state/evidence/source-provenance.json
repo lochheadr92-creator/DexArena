@@ -1,0 +1,22 @@
+[
+  {
+    "source": "C:\\Users\\RJLoc\\Documents\\Codex\\2026-11-05\\ca\\outputs\\DexArena-150-Original-Creatures-Emergent-Prompt.md",
+    "copy": "docs\\project-state\\evidence\\DexArena-150-Original-Creatures-Emergent-Prompt.md",
+    "sha256": "39cafc4a1e25cf6ee3567b6b2356050406b674a0488004f047ffaf3cbd2b3ad8"
+  },
+  {
+    "source": "C:\\Users\\RJLoc\\Documents\\Codex\\2026-11-05\\ca\\outputs\\DexArena-assessment.txt",
+    "copy": "docs\\project-state\\evidence\\DexArena-assessment.txt",
+    "sha256": "f6ead793b0097ec8d8596b9f6fb3bc4489c8f10115dd56fbfdac081fd0b58460"
+  },
+  {
+    "source": "C:\\Users\\RJLoc\\Documents\\Codex\\2026-11-05\\ca\\outputs\\DexArena-verification-log.txt",
+    "copy": "docs\\project-state\\evidence\\DexArena-verification-log.txt",
+    "sha256": "621904274dfc7f16d54c5146f627501fc5036b3bf750df868d0c675ea2f5d29d"
+  },
+  {
+    "source": "C:\\Users\\RJLoc\\OneDrive\\Pictures\\Dex Arena\\DexArena Original Creatures.pdf",
+    "sha256": "cef446428a81a59552906856867d5449a412723c4240e0ca4d3df0446253c11f",
+    "derivedText": "docs/project-state/evidence/DexArena-Original-Creatures-pdf-text.txt"
+  }
+]

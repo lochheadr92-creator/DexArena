@@ -1,0 +1,84 @@
+DexArena local assessment — 5 November 2026 (Australia/Brisbane)
+
+Repository: https://github.com/lochheadr92-creator/DexArena
+Local folder: C:\dev\DexArena
+Branch: main
+Commit: bccbff725066b02bd919e095812b01e0190b9f72
+Baseline and final tracked working tree: clean; main matches origin/main.
+No source changes, commits, or pushes were made.
+
+Assessment
+This is a substantial working browser game with a useful separation between simulation, rendering, data access, and progression. Its core build and sampled battle/replay behaviour work locally. Save reliability and reproducible setup need attention before treating it as release-ready.
+
+Architecture inspected
+- React 19 with Create React App / CRACO, Tailwind, Radix components and canvas rendering.
+- Fixed-tick seeded battle simulation under frontend/src/game; render effects in game/render; data, progression, saves, daily challenges and replay encoding under src/lib.
+- 493 Gen I–IV species retrieved from PokéAPI; IndexedDB caches data; localStorage stores device-local progress.
+- Quick battles, gauntlets, evolution and legendary unlocks, items, abilities/weather, presets, daily results and replay gallery are represented in code.
+- backend/server.py is an unused FastAPI/MongoDB scaffold according to memory/PRD.md. It is not needed for the game; no backend was installed or started.
+- No repository AGENTS.md or nested AGENTS.md was found. The owner instructions supplied in chat were followed.
+
+Checks actually performed
+1. Git branch, HEAD, remotes, worktree, staged/unstaged diff and lock inspection; clean fresh clone.
+2. Read README.md, SPEC.md, memory/PRD.md, memory/learnings.md, package/config files, historical test reports, and relevant implementation/test files.
+3. Installed declared dependencies using Yarn 1.22.22 on Node v24.19.0:
+   $env:NODE_USE_SYSTEM_CA='1'
+   yarn install --ignore-scripts --no-lockfile --non-interactive
+   The first attempt hit a local certificate-trust error. Using Node's system CA support resolved it without disabling certificate verification. Dependency lifecycle scripts were intentionally skipped. Peer-dependency/deprecation warnings remain in the install log. No lockfile was created.
+4. CI=true yarn test --watchAll=false --runInBand: 7 suites passed, 58 tests passed.
+5. yarn build: compiled successfully; main JavaScript 291.79 kB gzip, CSS 14.07 kB gzip.
+6. yarn start with BROWSER=none, HOST=127.0.0.1, PORT=3137: development server compiled successfully.
+7. Isolated headless Chromium browser, 390x844 viewport:
+   - Cold load reached all 493 roster cards in 57,396 ms; no horizontal page overflow.
+   - Six creatures selected through the UI; team survived navigation/reload.
+   - At the cold-load checkpoint, 1,233 requests to pokeapi.co were observed (including development-mode initialization/retries as applicable). This is one local measurement, not a universal startup benchmark.
+   - Live battle reached tick 302; no renderer errors at that checkpoint; sprite preparation took 1,970 ms with no reported fallbacks.
+   - __smokeTest seed=12345 at 1x, 4x, and with animations/animated sprites disabled: NPC winner, end tick 12025, identical HP, remaining counts and log hash 442f5857.
+   - __replayTest seed=2024: original and replay matched, NPC winner, end tick 10038; included scripted switches, auto-pick toggles, manual replacement picks and initial HP.
+   - Malformed import was accepted through the real file import/confirmation flow; opening Bulbasaur details produced a TypeError and an empty app root.
+8. Additional direct code diagnostics exercised malformed save validation and a simulated localStorage write exception. These are bounded diagnostics, not ordinary gameplay observations.
+
+Findings, ordered by practical priority
+
+1. HIGH — malformed save import can blank the app.
+   frontend/src/lib/save.js:30-34 checks typeof speciesWins === 'object', which accepts null. normalizeSave preserves that null. frontend/src/lib/progression.js:52-56 then indexes save.speciesWins[id].
+   Reproduction: export a valid save, change speciesWins to null, import and confirm, open a creature's details. The browser accepted and persisted the file, then threw 'Cannot read properties of null (reading 1)' and left #root empty.
+   Fix direction: validate/normalize the complete persisted schema before replacing the existing save; reject invalid fields with an actionable error. The test used an isolated disposable browser and did not touch the owner's browser save.
+
+2. MEDIUM — save failures are silently reported as successful state changes.
+   frontend/src/lib/save.js:109-116 catches localStorage write failures and returns the new save anyway. The UI can show new progress or 'Save imported' without durable persistence.
+   Direct diagnostic: setItem threw a simulated QuotaExceededError; persistSave returned the new totalWins and propagated no failure.
+   Fix direction: surface storage failure, preserve export/recovery access, and distinguish in-memory progress from persisted progress.
+
+3. MEDIUM — external scripts conflict with the documented network restriction.
+   SPEC.md:98 restricts network calls to PokéAPI and its sprite host. frontend/public/index.html loads Google Fonts, assets.emergent.sh/scripts/emergent-main.js, and initializes PostHog at ap.emergent.sh. The browser observed requests to those additional hosts.
+   Fix direction: decide which external services are intended, then align the shipped page and specification. This assessment does not establish the contents of analytics payloads or a data breach.
+
+4. MEDIUM — setup is not reproducibly captured.
+   No dependency lockfile or checked-in GitHub Actions workflow was found. The package pins many direct dependencies but transitive resolution is not locked; installation emitted peer-dependency warnings. README.md does not provide useful local setup instructions. scripts/verify_type_chart.py hardcodes /app/frontend, so it is not directly portable to this checkout.
+   Fix direction: record a known-good lockfile, document the supported Node/Yarn versions and frontend-only startup, and automate the existing checks. Do not treat this successful install as proof that future dependency resolution will be identical.
+
+5. UX follow-up — cold startup is heavy.
+   Full synchronization took about 57 seconds in this local development-browser run. Progressive cards and caching help, but the full Dex synchronization is still an onboarding cost. The code makes separate Pokémon/species requests plus memoized evolution-chain requests, and battle preparation waits for sync to finish or error.
+   Fix direction: measure production cold/warm startup separately and consider a smaller initial working set or a versioned data snapshot while preserving the agreed data/asset constraints.
+
+Verification gate
+Verdict: FAILED for an unrestricted release-readiness claim, because a save-import UI crash is reproduced and storage errors are swallowed.
+This does not invalidate the passing build, 58 tests, or the explicitly listed battle/replay checks.
+Not established: complete gameplay balance, all abilities/terrains/seeds, every gauntlet/daily/evolution flow, malformed replay resilience, full offline behaviour, long-duration play, mobile hardware performance, other browsers, or production deployment.
+Historical test reports were read as prior claims, not counted as freshly rerun results.
+Minimum next step: repair save validation and failure reporting with focused regression tests; resolve the external-script policy; establish a locked and documented setup. Re-run relevant tests and browser flows after those changes.
+
+Artifacts
+- DexArena-browser-checks.json: observed browser results, requests by host, console/page errors.
+- DexArena-diagnostics.json: direct save-validation and storage-failure results.
+- DexArena-verification-log.txt: test and build output.
+- DexArena-roster.png and DexArena-battle.png: screenshots from the local browser run.
+
+Local usage
+Dependencies are installed in C:\dev\DexArena\frontend\node_modules.
+The production build is in C:\dev\DexArena\frontend\build.
+For later startup in PowerShell:
+  Set-Location 'C:\dev\DexArena\frontend'
+  yarn start
+No Python backend, database or game API key is required by the current frontend.

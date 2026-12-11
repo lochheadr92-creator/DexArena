@@ -8,14 +8,27 @@ import { ensureSprite, spriteReport } from "@/game/render/sprites";
 import { rivalPlan, legendWeather } from "@/lib/rival";
 import { buildCatalog, optionsFor } from "@/lib/items";
 import { abilityFor, abilityName, randomAbility, isImplemented, WEATHER } from "@/game/abilities";
+import { ORIGINAL_CONTENT_VERSION, originalAssetsReady, originalPreviewReady, originalMoves } from "@/content/originals";
 
 export const mappingLines = (creature, moves) =>
   moves.map((m) => `${creature.displayName}: ${m.name} [${m.type}/${m.damageClass} pow ${m.power}${m.accuracy != null ? ` acc ${m.accuracy}` : ""}] → ${m.shape}, cd ${m.cooldownSec.toFixed(1)}s${m.status ? `, ${m.status.kind} ${m.status.chance}%${m.status.attaches ? "" : " (not attached)"}` : ""}`);
 
 export async function buildMovesets(creatures, overrides = {}, log = []) {
+  const original = creatures.length > 0 && creatures.every(c => c.rosterId === 'originals');
   const learnIds = creatures.flatMap((c) => c.moves.map((m) => m.id));
-  const overrideIds = Object.values(overrides).flat();
-  let moveMap = await ensureMoves([...learnIds, ...overrideIds, STRUGGLE_ID]);
+  if (original) {
+    if (learnIds.some(id => !originalMoves[id])) throw new Error('Original learnset references an unknown local move');
+    for (const c of creatures) {
+      const chosen = overrides[c.id];
+      const learnable = new Set([...c.moves, ...(c.tmMoves || [])].map(m => m.id));
+      if (chosen && (!Array.isArray(chosen) || chosen.length !== 4 || new Set(chosen).size !== 4 || chosen.some(id => !originalMoves[id] || !learnable.has(id)))) {
+        throw new Error(`Invalid original moveset for ${c.displayName}`);
+      }
+    }
+  }
+  const overrideIds = original ? creatures.flatMap(c => overrides[c.id] || []) : Object.values(overrides).flat();
+  const fallbackIds = original ? [] : [STRUGGLE_ID];
+  let moveMap = await ensureMoves([...learnIds, ...overrideIds, ...fallbackIds]);
   const needsTm = creatures.filter((c) => !overrides[c.id] && c.moves.filter((m) => moveMap[m.id] && moveMap[m.id].damageClass !== "status" && moveMap[m.id].power > 0).length < 4);
   if (needsTm.length) {
     const tmIds = needsTm.flatMap((c) => (c.tmMoves || []).map((m) => m.id));
@@ -30,7 +43,13 @@ export async function buildMovesets(creatures, overrides = {}, log = []) {
   });
 }
 
-export async function prepareBattle({ creatures, unlockedIds, playerIds, terrainId, seed, movesetOverrides = {}, npcMovesetOverrides = {}, autoPick = false, archetypeId = null, npcIds = null, slot = null, rivalLevel = null, totalWins = 0, initialHp = null, replayInputs = null, playerHasLegendary = false, trace = false, onProgress = () => {}, decodeSprites = true, abilityPicks = {}, playerAbilityIds = null, npcAbilityIds = null, abilitiesEnabled = true, initialWeather }) {
+export async function prepareBattle({ creatures, unlockedIds, playerIds, terrainId, seed, movesetOverrides = {}, npcMovesetOverrides = {}, autoPick = false, archetypeId = null, npcIds = null, slot = null, rivalLevel = null, totalWins = 0, initialHp = null, replayInputs = null, playerHasLegendary = false, trace = false, onProgress = () => {}, decodeSprites = true, abilityPicks = {}, playerAbilityIds = null, npcAbilityIds = null, abilitiesEnabled = true, initialWeather, artPreview = false }) {
+  const rosterIds = new Set(Object.values(creatures).map(c => c.rosterId || 'pokemon'));
+  if (rosterIds.has('originals') && rosterIds.size !== 1) throw new Error('Mixed-roster battles are not supported');
+  const original = rosterIds.has('originals');
+  if (original && decodeSprites && Object.values(creatures).some(c => !(artPreview ? originalPreviewReady(c) : originalAssetsReady(c)))) {
+    throw new Error('Original creature artwork is still in production; playable release is not ready');
+  }
   const log = [];
   const rng = makeRng((seed ^ 0x9e3779b9) >>> 0);
   const archetype = archetypeConfig.archetypes[archetypeId || rng.pick(archetypeConfig.quickBattlePool)];
@@ -87,5 +106,6 @@ export async function prepareBattle({ creatures, unlockedIds, playerIds, terrain
   if (replayInputs) state.replayInputs = replayInputs.map((x) => ({ ...x })).sort((a, b) => a.tick - b.tick);
   state.battleId = `${seed}-${Date.now().toString(36)}`;
   state.meta = { archetype: archetype.id, slot: difficultySlot, rival: plan, initialHp, mapping, log, spriteStats, damageScale: engine.DAMAGE_SCALE, weather, abilities: { player: playerAbilities, npc: npcAbilities, enabled: abilitiesEnabled } };
+  if (original) state.meta.content = { rosterId: 'originals', version: ORIGINAL_CONTENT_VERSION };
   return state;
 }

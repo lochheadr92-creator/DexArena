@@ -1,0 +1,49 @@
+DexArena verification — 2026-11-05 Australia/Brisbane
+Repository HEAD bccbff725066b02bd919e095812b01e0190b9f72
+
+TEST OUTPUT
+yarn run v1.22.22
+$ craco test --watchAll=false --runInBand
+PASS src/lib/__tests__/abilities.test.js
+PASS src/lib/__tests__/loadouts.test.js
+PASS src/lib/__tests__/items.test.js
+PASS src/lib/__tests__/credit.test.js
+PASS src/lib/__tests__/gauntlet.test.js
+PASS src/lib/__tests__/daily.test.js
+PASS src/lib/__tests__/rival.test.js
+
+Test Suites: 7 passed, 7 total
+Tests:       58 passed, 58 total
+Snapshots:   0 total
+Time:        2.802 s
+Ran all test suites.
+Done in 4.34s.
+
+BUILD OUTPUT
+yarn run v1.22.22
+$ craco build
+(node:21680) [DEP0176] DeprecationWarning: fs.F_OK is deprecated, use fs.constants.F_OK instead
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Creating an optimized production build...
+Compiled successfully.
+
+File sizes after gzip:
+
+  291.79 kB  build\static\js\main.d4373421.js
+  14.07 kB   build\static\css\main.b973ac42.css
+
+The project was built assuming it is hosted at /.
+You can control this with the homepage field in your package.json.
+
+The build folder is ready to be deployed.
+You may serve it with a static server:
+
+  npm install -g serve
+  serve -s build
+
+Find out more about deployment here:
+
+  https://cra.link/deployment
+
+Done in 16.17s.
+

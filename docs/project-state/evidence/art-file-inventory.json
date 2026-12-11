@@ -1,0 +1,211 @@
+{
+  "captureDate": "2026-11-05",
+  "scope": "File inventory and image header decoding only; no visual acceptance or production-readiness claim.",
+  "files": [
+    {
+      "path": "C:\\Users\\RJLoc\\OneDrive\\Pictures\\Dex Arena\\Animated Fernokka Idle Loop.gif",
+      "bytes": 492435,
+      "sha256": "d21b3723de24dd6beae6f1d16111dce5dbfcd6e28c34ac24a525393d0e200709",
+      "format": "GIF",
+      "width": 356,
+      "height": 346,
+      "frames": 12,
+      "mode": "P"
+    },
+    {
+      "path": "C:\\Users\\RJLoc\\OneDrive\\Pictures\\Dex Arena\\Animated Purple Spirit Crouch Loop.gif",
+      "bytes": 497405,
+      "sha256": "2ada366d9e05768f6d776dc5ffc8f611bb897f3d9cb96df0473a5b56170fbb65",
+      "format": "GIF",
+      "width": 358,
+      "height": 355,
+      "frames": 12,
+      "mode": "P"
+    },
+    {
+      "path": "C:\\Users\\RJLoc\\OneDrive\\Pictures\\Dex Arena\\Armored Moss Bear Tardigrade.png",
+      "bytes": 1489353,
+      "sha256": "5b301fc9b1991d74ef2dca080ceb638395fac033b61ad21cbeac5b67a8b735e6",
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "frames": 1,
+      "mode": "RGB"
+    },
+    {
+      "path": "C:\\Users\\RJLoc\\OneDrive\\Pictures\\Dex Arena\\Armored Mossback Creature Turnaround.png",
+      "bytes": 1722979,
+      "sha256": "1ad3869790da58fa3973f29e309f1b03264075a6fefed2acd257288bd5379491",
+      "format": "PNG",
+      "width": 1774,
+      "height": 887,
+      "frames": 1,
+      "mode": "RGB"
+    },
+    {
+      "path": "C:\\Users\\RJLoc\\OneDrive\\Pictures\\Dex Arena\\Armored Mossy Tardigrade Diver.png",
+      "bytes": 1628624,
+      "sha256": "a3e46f81e948882e470e78222ab7b21867ef1373d251b986830c23eace234550",
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "frames": 1,
+      "mode": "RGB"
+    },
+    {
+      "path": "C:\\Users\\RJLoc\\OneDrive\\Pictures\\Dex Arena\\DexArena Original Creatures.pdf",
+      "bytes": 4823311,
+      "sha256": "cef446428a81a59552906856867d5449a412723c4240e0ca4d3df0446253c11f"
+    },
+    {
+      "path": "C:\\Users\\RJLoc\\OneDrive\\Pictures\\Dex Arena\\Fernokka with Lime Fern Patterns - Copy.png",
+      "bytes": 1272774,
+      "sha256": "a16e6df73e4c8400dcf949c090559ffc20568497c358ba601da2e48dbbf85d6f",
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "frames": 1,
+      "mode": "RGB"
+    },
+    {
+      "path": "C:\\Users\\RJLoc\\OneDrive\\Pictures\\Dex Arena\\Fernokka with Lime Fern Patterns.png",
+      "bytes": 1272774,
+      "sha256": "a16e6df73e4c8400dcf949c090559ffc20568497c358ba601da2e48dbbf85d6f",
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "frames": 1,
+      "mode": "RGB"
+    },
+    {
+      "path": "C:\\Users\\RJLoc\\OneDrive\\Pictures\\Dex Arena\\Glowing Lemur Spirit and Mystical Larvae.png",
+      "bytes": 1592347,
+      "sha256": "b48ab5b2e3f1f20707a9945b38b807775a274ead57683cc6e46f04998a4c54e9",
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "frames": 1,
+      "mode": "RGB"
+    },
+    {
+      "path": "C:\\Users\\RJLoc\\OneDrive\\Pictures\\Dex Arena\\Mirrored Plum-Purple Bubble-Crop Bird Sheet.png",
+      "bytes": 1548333,
+      "sha256": "6e07f8c43161af9fff14ca741f641eea2df5e66de08b239a0649867295dbc065",
+      "format": "PNG",
+      "width": 1774,
+      "height": 887,
+      "frames": 1,
+      "mode": "RGB"
+    },
+    {
+      "path": "C:\\Users\\RJLoc\\OneDrive\\Pictures\\Dex Arena\\Mosshull Armored Creature Turnaround.png",
+      "bytes": 1579868,
+      "sha256": "178a20d7a50e8d88fff22a26d4270722c16aaa418610aa92d0cc89827950ac45",
+      "format": "PNG",
+      "width": 1774,
+      "height": 887,
+      "frames": 1,
+      "mode": "RGB"
+    },
+    {
+      "path": "C:\\Users\\RJLoc\\OneDrive\\Pictures\\Dex Arena\\Mossplods Turnaround Sheet.png",
+      "bytes": 1418081,
+      "sha256": "04e0826f4bec22d8f75aac47f16468fac487ad458eea19e1c15a9931e394c74c",
+      "format": "PNG",
+      "width": 1774,
+      "height": 887,
+      "frames": 1,
+      "mode": "RGB"
+    },
+    {
+      "path": "C:\\Users\\RJLoc\\OneDrive\\Pictures\\Dex Arena\\Mossy Water Bear Cartoon.png",
+      "bytes": 1339077,
+      "sha256": "0a2b8e923935ed2aa50ad876ef662023fd4f951d3de925e19b603294090a4a11",
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "frames": 1,
+      "mode": "RGB"
+    },
+    {
+      "path": "C:\\Users\\RJLoc\\OneDrive\\Pictures\\Dex Arena\\Musquawk\u2019s Bouncy Branch Hop Animation.gif",
+      "bytes": 431386,
+      "sha256": "4965a618425aa2a65c6f2d29b2027e217cf406b1aae7a76b8092248fad838531",
+      "format": "GIF",
+      "width": 357,
+      "height": 357,
+      "frames": 12,
+      "mode": "P"
+    },
+    {
+      "path": "C:\\Users\\RJLoc\\OneDrive\\Pictures\\Dex Arena\\Nocturnal Creature Turnaround with Glowing Grubs.png",
+      "bytes": 1656956,
+      "sha256": "c7c98ca25435b890c47495952dfaa9148e40ded0a4bb1c4f3f908373082153b6",
+      "format": "PNG",
+      "width": 1774,
+      "height": 887,
+      "frames": 1,
+      "mode": "RGB"
+    },
+    {
+      "path": "C:\\Users\\RJLoc\\OneDrive\\Pictures\\Dex Arena\\Pixel Deer Walking Animation - Copy.gif",
+      "bytes": 448365,
+      "sha256": "964c225ed4256143db641868609d049d33d9daf2e073197b722f96aaa3ac3704",
+      "format": "GIF",
+      "width": 356,
+      "height": 338,
+      "frames": 12,
+      "mode": "P"
+    },
+    {
+      "path": "C:\\Users\\RJLoc\\OneDrive\\Pictures\\Dex Arena\\Pixel Deer Walking Animation.gif",
+      "bytes": 448365,
+      "sha256": "964c225ed4256143db641868609d049d33d9daf2e073197b722f96aaa3ac3704",
+      "format": "GIF",
+      "width": 356,
+      "height": 338,
+      "frames": 12,
+      "mode": "P"
+    },
+    {
+      "path": "C:\\Users\\RJLoc\\OneDrive\\Pictures\\Dex Arena\\Pixel-Art Creature Hop Animation.gif",
+      "bytes": 493631,
+      "sha256": "3c811d80e9999feb967a4cd820e95ed0094047e80fb05452f7fb2e874bee3a95",
+      "format": "GIF",
+      "width": 355,
+      "height": 356,
+      "frames": 12,
+      "mode": "P"
+    },
+    {
+      "path": "C:\\Users\\RJLoc\\OneDrive\\Pictures\\Dex Arena\\Smug Plum Hoatzin with Glowing Crop.png",
+      "bytes": 1440656,
+      "sha256": "4b7657a6381600486dc88aa71491c17d33068ca68245c6d9743e10f68c3ca268",
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "frames": 1,
+      "mode": "RGB"
+    },
+    {
+      "path": "C:\\Users\\RJLoc\\OneDrive\\Pictures\\Dex Arena\\Stylized Okapi Forest Creature Turnaround.png",
+      "bytes": 1424306,
+      "sha256": "7295ce4671dbf99d570cbdb5935f6c0eba5b2be1bbd6e1052a4fe2493ed02fdc",
+      "format": "PNG",
+      "width": 1774,
+      "height": 887,
+      "frames": 1,
+      "mode": "RGB"
+    },
+    {
+      "path": "C:\\Users\\RJLoc\\OneDrive\\Pictures\\Dex Arena\\Water Bear Evolution Animation.gif",
+      "bytes": 380351,
+      "sha256": "7ed5b00fa298533a33c867639e6128051ee83cf87d98ce2c050894aeedb35527",
+      "format": "GIF",
+      "width": 720,
+      "height": 237,
+      "frames": 9,
+      "mode": "P"
+    }
+  ]
+}

@@ -1,11 +1,14 @@
 import { parseGIF, decompressFrames } from "gifuct-js";
 import { idbGet, idbPut, STORE_SPRITES } from "@/lib/idb";
 import { animations } from "@/game/config";
+import { originalAssets } from "@/content/originals";
 
 const cache = new Map();
 export const spriteReport = { fallbacks: [], decoded: [] };
 
-export const spriteKey = (creatureId, facing) => `${creatureId}:${facing}`;
+export const spriteKey = (creatureId, facing) => originalAssets[creatureId]
+  ? `originals:v1:${originalAssets[creatureId].assetVersion || 'missing'}:${creatureId}:${facing}`
+  : `${creatureId}:${facing}`;
 export const getSprite = (key) => cache.get(key);
 
 function loadImage(url) {
@@ -72,6 +75,7 @@ export async function ensureSprite(creature, facing) {
   if (animations.animatedSprites && animUrl) {
     try {
       let stored = await idbGet(STORE_SPRITES, key).catch(() => null);
+      if (creature.rosterId === 'originals' && stored?.url !== animUrl) stored = null;
       if (stored) source = "idb";
       else {
         const res = await fetch(animUrl);
@@ -81,18 +85,22 @@ export async function ensureSprite(creature, facing) {
         source = "network";
       }
       entry = entryFromStored(stored);
+      if (creature.rosterId === 'originals' && (entry.frames.length !== originalAssets[creature.id]?.frameCount || entry.width !== 96 || entry.height !== 96 || entry.delays.some(d => d !== originalAssets[creature.id]?.frameDelayMs))) throw new Error('Invalid original animation');
     } catch (err) {
+      if (creature.rosterId === 'originals') throw new Error(`${creature.displayName} ${facing} animation failed: ${err.message}`);
       spriteReport.fallbacks.push({ id: creature.id, name: creature.name, facing, reason: err.message });
     }
   }
   if (!entry) {
+    if (creature.rosterId === 'originals' && (!staticUrl || (animations.animatedSprites && !animUrl))) throw new Error(`Missing original artwork: ${creature.displayName}`);
     try {
       const img = await loadImage(staticUrl);
       entry = { kind: "static", img, width: img.naturalWidth, height: img.naturalHeight, frames: [img], delays: [1000], total: 1000 };
       if (animations.animatedSprites && animUrl && !spriteReport.fallbacks.some((f) => f.id === creature.id && f.facing === facing)) {
         spriteReport.fallbacks.push({ id: creature.id, name: creature.name, facing, reason: "no animated url" });
       }
-    } catch {
+    } catch (err) {
+      if (creature.rosterId === 'originals') throw err;
       entry = { kind: "none", frames: [], delays: [], total: 1, width: 1, height: 1 };
     }
   }
