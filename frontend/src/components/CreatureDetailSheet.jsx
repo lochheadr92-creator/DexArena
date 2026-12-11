@@ -1,6 +1,6 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { Lock, Minus, Plus, Sparkles, X } from "lucide-react";
+import { FlipHorizontal, Lock, Minus, Plus, Sparkles, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useGame } from "@/context/GameContext";
 import { typeColor } from "@/lib/types";
@@ -40,10 +40,16 @@ const SpeciesRecord = ({ save, id }) => {
 };
 
 const STAT_ORDER = ["hp", "atk", "def", "spa", "spd", "spe"];
+const prefersReducedMotion = () => typeof window !== "undefined" && window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 export const CreatureDetailSheet = ({ creatureId, onClose, onPick, onToggleTeam }) => {
   const { creatures, unlockedIds, save, dexSort } = useGame();
   const creature = creatureId ? creatures[creatureId] : null;
+  const [flipped, setFlipped] = useState(false);
+
+  useEffect(() => {
+    setFlipped(false);
+  }, [creatureId]);
 
   useEffect(() => {
     if (!creature) return undefined;
@@ -61,6 +67,11 @@ export const CreatureDetailSheet = ({ creatureId, onClose, onPick, onToggleTeam 
   const shiny = creature ? !locked && isShiny(creature, save.shinySeed, save.shinyRate) : false;
   const inTeam = creature ? save.team.includes(creature.id) : false;
   const accent = creature ? typeColor(creature.types[0]) : "#3B82F6";
+  const motionOk = !prefersReducedMotion();
+  const canFlip = !!(creature?.spriteBack || creature?.framesBack?.length);
+  const flipFrames = flipped ? creature?.framesBack : creature?.framesFront;
+  const useFrames = motionOk && Array.isArray(flipFrames) && flipFrames.length > 1;
+  const flipStatic = flipped ? creature?.spriteBack || creature?.sprite || creature?.artwork : creature?.artwork || creature?.sprite;
 
   return (
     <AnimatePresence>
@@ -100,15 +111,39 @@ export const CreatureDetailSheet = ({ creatureId, onClose, onPick, onToggleTeam 
 
             <div className="relative p-5 pb-6 sm:p-6">
               <div className="flex items-start gap-4">
-                <div className="relative flex h-28 w-28 shrink-0 items-center justify-center rounded-2xl border border-slate-800 bg-slate-950/60">
-                  <SpriteImg src={creature.artwork} alt={creature.displayName} pixelated={false} shiny={shiny} className="h-24 w-24" />
+                <button
+                  type="button"
+                  data-testid="detail-sprite-flip"
+                  onClick={() => canFlip && setFlipped((f) => !f)}
+                  aria-label="Flip front and back view"
+                  className={cn(
+                    "relative flex h-28 w-28 shrink-0 items-center justify-center rounded-2xl border border-slate-800 bg-slate-950/60",
+                    canFlip && "cursor-pointer transition-colors hover:border-slate-700",
+                  )}
+                >
+                  <div className="relative h-24 w-24 overflow-hidden rounded-xl">
+                    {useFrames ? (
+                      <>
+                        <SpriteImg src={flipFrames[0]} alt={creature.displayName} pixelated={false} shiny={shiny} className="dex-anim-a absolute inset-0 h-full w-full" />
+                        <SpriteImg src={flipFrames[1]} alt="" pixelated={false} shiny={shiny} className="dex-anim-b absolute inset-0 h-full w-full" />
+                      </>
+                    ) : (
+                      <SpriteImg src={flipStatic} alt={creature.displayName} pixelated={false} shiny={shiny} className="h-full w-full" />
+                    )}
+                    {shiny && motionOk && <span aria-hidden className="dex-shimmer pointer-events-none absolute inset-0" />}
+                  </div>
+                  {canFlip && (
+                    <span className="absolute bottom-1 right-1 inline-flex items-center gap-0.5 rounded-full border border-slate-700 bg-slate-900/90 px-1.5 py-0.5 font-mono text-[8px] uppercase tracking-wider text-slate-300">
+                      <FlipHorizontal className="h-2.5 w-2.5" /> {flipped ? "Back" : "Front"}
+                    </span>
+                  )}
                   {locked && (
                     <span className="absolute -bottom-2 left-1/2 flex -translate-x-1/2 items-center gap-1 rounded-full border border-slate-700 bg-slate-900 px-2 py-0.5 font-mono text-[9px] uppercase tracking-wider text-slate-300">
                       {isSealed(creature) ? <Sparkles className="h-3 w-3 text-purple-400" /> : <Lock className="h-3 w-3" />}
                       {isSealed(creature) ? "Sealed" : "Locked"}
                     </span>
                   )}
-                </div>
+                </button>
                 <div className="min-w-0 flex-1 pt-1">
                   <div className="flex items-center gap-2">
                     <span className="font-accent text-[9px] text-slate-500">{dexNo(displayNo(creature, dexSort))}</span>
